@@ -4,6 +4,28 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="author" content="Marsha Kerr Talley">
+    <meta name="publisher" content="Marsha Kerr Talley">
+    <meta name="rights-holder" content="Marsha Kerr Talley">
+    <meta name="copyright" content="Copyright © 2026 Marsha Kerr Talley. All Rights Reserved.">
+    <meta name="DC.rightsHolder" content="Marsha Kerr Talley">
+    <link rel="copyright" href="https://marshakerrtalley.com/returning-to-jamaica#copyright-notice">
+    <!--
+        Copyright & Intellectual Property Notice
+
+        Copyright © 2026 Marsha Kerr Talley. All Rights Reserved.
+
+        Returning to Jamaica — A Living Magazine is an original digital publication created and developed by Marsha Kerr Talley.
+
+        Its original articles, personal accounts, photography, editorial design, interactive resources, and proprietary source code are protected intellectual property to the extent owned by Marsha Kerr Talley.
+
+        Readers are encouraged to share links to the publication. Except as permitted by applicable law, unauthorised reproduction, adaptation, redistribution, republication or commercial use of protected material without prior written permission is prohibited.
+
+        Third-party materials and referenced sources remain the property of their respective rights holders.
+
+        Author / Publisher / Rights holder: Marsha Kerr Talley
+        Live Inspired | Turning Pain Into Possibility™
+    -->
     <base href="https://marshakerrtalley.com/">
     <title>Returning to Jamaica — A Living Magazine | Marsha Kerr Talley</title>
     <meta name="description" content="Returning to Jamaica through Marsha Kerr Talley's lived experience: practical guidance, personal stories, local discoveries and an interactive relocation planner.">
@@ -1770,6 +1792,158 @@
         .contents-page .toc-link { padding: 8px 0; }
     }
 
+
+    /* Rights notice uses the existing editorial style without a chapter opener. */
+    .reader-foot .reader-copyright {
+        display: block;
+        margin-top: 4px;
+        color: inherit;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+    }
+    .reader-foot .reader-copyright:focus-visible {
+        outline: 2px solid #319fa2;
+        outline-offset: 2px;
+    }
+    .page-number .front-copyright {
+        font-size: 9px;
+        line-height: 1.2;
+        text-align: center;
+        letter-spacing: 0;
+        color: #4d6a65;
+    }
+    .rights-page h2 {
+        font-size: 32px;
+        line-height: 1.12;
+        margin: 0 0 24px;
+    }
+    .rights-page .rights-owner {
+        margin-bottom: 19px;
+        color: #0b5559;
+    }
+    .rights-page .rights-brand {
+        padding-top: 15px;
+        margin-top: 22px;
+        border-top: 1px solid var(--line);
+        font-size: 12px;
+        color: #4d6a65;
+    }
+    @media (max-width: 760px) {
+        .rights-page h2 { font-size: 27px; }
+        .page-number .front-copyright { font-size: 8px; }
+    }
+
+
+    /* Compact, readable contents with an explicit total and continuation control. */
+    .contents-page h2 {
+        font-size: 40px;
+        line-height: 1.08;
+        margin: 8px 0 10px;
+    }
+    .contents-page .toc-overview {
+        display: grid;
+        grid-template-columns: minmax(0,1fr) auto;
+        gap: 8px;
+        align-items: center;
+        min-height: 32px;
+        margin: 0 0 12px;
+        color: #587472;
+        font: 600 11px/1.4 Manrope, Arial, sans-serif;
+    }
+    .contents-page .toc-navigation {
+        border: 1px solid #98b9b2;
+        border-radius: 2px;
+        background: #eef5ef;
+        padding: 6px 8px;
+        color: #0b5559;
+        font: 700 10px/1.3 Manrope, Arial, sans-serif;
+        cursor: pointer;
+        white-space: nowrap;
+    }
+    .contents-page .toc-navigation[data-inactive="true"] {
+        visibility: hidden;
+    }
+    .contents-page .toc-group { margin: 0 0 8px; }
+    .contents-page .toc-group-title { padding: 5px 0; margin: 0 0 2px; }
+    .contents-page .toc-link {
+        padding: 5px 0;
+        line-height: 1.3 !important;
+        font-size: 12px !important;
+    }
+    @media (max-width: 760px) {
+        .contents-page h2 { font-size: 36px; }
+        .contents-page .toc-link { padding: 8px 0; }
+        .contents-page .toc-group { margin-bottom: 12px; }
+    }
+    @media print {
+        .contents-page .toc-navigation { visibility: hidden; }
+    }
+
+
+    /* Cover and introductory leaf share the magazine's editorial hierarchy. */
+    .cover-type .cover-subtitle {
+        font-size: 14px;
+        line-height: 1.5;
+        max-width: 340px;
+        letter-spacing: 0;
+        margin: 0 0 17px;
+    }
+    .cover-type .cover-author {
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 1.35;
+        letter-spacing: .025em;
+        margin: 0;
+    }
+    .cover-photo:after {
+        background: linear-gradient(0deg, #062b30ed 0%, #062b30bb 26%, #062b3040 56%, transparent 75%);
+    }
+    .editorial-intro { background: #eef5ef; }
+    .editorial-intro .page-content {
+        display: flex;
+        flex-direction: column;
+    }
+    .editorial-intro h2 {
+        font-size: 46px;
+        font-weight: 500;
+        line-height: 1.08;
+        margin: 18px 0 22px;
+        letter-spacing: -.025em;
+    }
+    .editorial-intro .editorial-intro-deck {
+        font-size: 16px;
+        line-height: 1.65;
+        max-width: 370px;
+        margin: 0 0 32px;
+    }
+    .editorial-intro-brand {
+        margin-top: auto;
+        border-top: 1px solid #a7c5bd;
+        padding-top: 22px;
+    }
+    .editorial-intro .editorial-brand-name {
+        font: 700 13px/1.4 Manrope, Arial, sans-serif;
+        color: #0b5559;
+        margin: 0 0 5px;
+    }
+    .editorial-intro .editorial-brand-line {
+        font: 500 18px/1.3 'Cormorant Garamond', Georgia, serif;
+        color: #0b5559;
+        margin: 0 0 14px;
+    }
+    .editorial-intro .editorial-brand-copyright {
+        font-size: 10px;
+        line-height: 1.4;
+        color: #536b69;
+        margin: 0;
+    }
+    @media (max-width: 760px) {
+        .cover-type .cover-subtitle { font-size: 13px; }
+        .cover-type .cover-author { font-size: 15px; }
+        .editorial-intro h2 { font-size: 39px; }
+        .editorial-intro .editorial-intro-deck { font-size: 15px; }
+    }
+
 </style>
 </head>
 <body>
@@ -1794,7 +1968,7 @@
     </nav>
     <main id="book" aria-label="Returning to Jamaica magazine"></main>
     <footer class="reader-foot">
-        <span>Marsha Kerr Talley · Live Inspired | Turning Pain Into Possibility™</span>
+        <span>Marsha Kerr Talley · Live Inspired | Turning Pain Into Possibility™<a class="reader-copyright" href="#copyright-notice" data-goto="copyright-notice">© 2026 Marsha Kerr Talley. All Rights Reserved.</a></span>
         <span>Use the arrows or swipe to turn pages.</span>
     </footer>
     <dialog id="chapterMenu" aria-labelledby="chapterMenuTitle">
@@ -1890,10 +2064,10 @@
                                             This is not a holiday. Living here as an adult is a whole different experience. It requires a level of patience I do not always have.
                                           </p>
                     <p class="lead">
-                                            For full clarity, this page is not about bashing Jamaica. I love being home again. I am sharing what I am learning so that others
+                                            For full clarity, this magazine is not about bashing Jamaica. I love being home again. I am sharing what I am learning so that others
                                             who want to return can make informed decisions, avoid unnecessary and painful pitfalls, and hopefully have an easier transition home.
                                           </p>
-                    <div aria-label="About this page" class="hero-byline">
+                    <div aria-label="About this magazine" class="hero-byline">
                         <span>Writer · Educator · Returning Resident</span>
                         <span>Jamaica, in real time</span>
                     </div>
@@ -1920,55 +2094,80 @@
     <div class="contents-leaf">
         <span class="editorial-eyebrow">The returning resident’s edition</span>
         <h2>In this issue</h2>
-        <p class="contents-intro">The practical details. The personal stories. Find the part you need.</p>
+        <p class="contents-intro">Contents 1/2 · 28 chapters</p>
         <h3 class="contents-group">Getting started</h3>
+        
         <a class="contents-row" href="#introduction"><span class="contents-no">01</span><span>Coming home, honestly</span><span class="contents-page" data-page-for="introduction">↗</span></a>
-        <a class="contents-row" href="#series"><span class="contents-no">02</span><span>The audio journal</span><span class="contents-page" data-page-for="series">↗</span></a>
+        
+        <a class="contents-row" href="#series"><span class="contents-no">02</span><span>Audio series — listen to episodes</span><span class="contents-page" data-page-for="series">↗</span></a>
+        
         <a class="contents-row" href="#prepare"><span class="contents-no">03</span><span>Before you move</span><span class="contents-page" data-page-for="prepare">↗</span></a>
+        
         <a class="contents-row" href="#verify"><span class="contents-no">04</span><span>Safety &amp; verification</span><span class="contents-page" data-page-for="verify">↗</span></a>
+        
         <h3 class="contents-group">Shipping &amp; relocation</h3>
+        
         <a class="contents-row" href="#shipping"><span class="contents-no">05</span><span>Shipping your belongings</span><span class="contents-page" data-page-for="shipping">↗</span></a>
+        
         <a class="contents-row" href="#consultations"><span class="contents-no">06</span><span>Personal relocation guidance</span><span class="contents-page" data-page-for="consultations">↗</span></a>
+        
         <a class="contents-row" href="#brokers"><span class="contents-no">07</span><span>Finding a licensed broker</span><span class="contents-page" data-page-for="brokers">↗</span></a>
+        
         <a class="contents-row" href="#car-import-export"><span class="contents-no">08</span><span>Bringing your car home</span><span class="contents-page" data-page-for="car-import-export">↗</span></a>
-    </div>
-    <div class="contents-leaf">
-        <span class="editorial-eyebrow">The returning resident’s edition</span>
-        <h2>In this issue</h2>
-        <p class="contents-intro">Contents continued</p>
+    
         <h3 class="contents-group">Settling in</h3>
+        
         <a class="contents-row" href="#arrival"><span class="contents-no">09</span><span>Your first days</span><span class="contents-page" data-page-for="arrival">↗</span></a>
+        
         <a class="contents-row" href="#networking"><span class="contents-no">10</span><span>People &amp; connections</span><span class="contents-page" data-page-for="networking">↗</span></a>
+        
         <a class="contents-row" href="#getting-around"><span class="contents-no">11</span><span>Getting around</span><span class="contents-page" data-page-for="getting-around">↗</span></a>
+        
         <a class="contents-row" href="#power"><span class="contents-no">12</span><span>Power &amp; internet</span><span class="contents-page" data-page-for="power">↗</span></a>
+        
         <a class="contents-row" href="#technical-innovators"><span class="contents-no">13</span><span>A personal recommendation</span><span class="contents-page" data-page-for="technical-innovators">↗</span></a>
+        
         <a class="contents-row" href="#housing"><span class="contents-no">14</span><span>Finding a home</span><span class="contents-page" data-page-for="housing">↗</span></a>
+        
         <a class="contents-row" href="#costs"><span class="contents-no">15</span><span>Money &amp; the real costs</span><span class="contents-page" data-page-for="costs">↗</span></a>
+        
         <a class="contents-row" href="#banking"><span class="contents-no">16</span><span>Opening a bank account</span><span class="contents-page" data-page-for="banking">↗</span></a>
+    
     </div>
     <div class="contents-leaf">
         <span class="editorial-eyebrow">The returning resident’s edition</span>
         <h2>In this issue</h2>
-        <p class="contents-intro">Contents continued</p>
+        <p class="contents-intro">Contents 2/2 · 28 chapters</p>
         <h3 class="contents-group">Life in Jamaica &amp; articles</h3>
+        
         <a class="contents-row" href="#accent"><span class="contents-no">17</span><span>Accent &amp; belonging</span><span class="contents-page" data-page-for="accent">↗</span></a>
+        
         <a class="contents-row" href="#jamaican-yet-a-foreigner"><span class="contents-no">18</span><span>Jamaican, Yet a Foreigner?</span><span class="contents-page" data-page-for="jamaican-yet-a-foreigner">↗</span></a>
+        
         <a class="contents-row" href="#returning-jamaica-27-november-2026"><span class="contents-no">19</span><span>Audio journal · 27 November 2026</span><span class="contents-page" data-page-for="returning-jamaica-27-november-2026">↗</span></a>
+        
         <a class="contents-row" href="#living"><span class="contents-no">20</span><span>Making a life here</span><span class="contents-page" data-page-for="living">↗</span></a>
+        
         <a class="contents-row" href="#finding-my-jamaica"><span class="contents-no">21</span><span>Finding My Jamaica</span><span class="contents-page" data-page-for="finding-my-jamaica">↗</span></a>
+        
         <a class="contents-row" href="#conversation"><span class="contents-no">22</span><span>The bigger conversation</span><span class="contents-page" data-page-for="conversation">↗</span></a>
+        
         <a class="contents-row" href="#jamaica-re-colonised"><span class="contents-no">23</span><span>Jamaica, I hate to tell you. You have been re-colonised.</span><span class="contents-page" data-page-for="jamaica-re-colonised">↗</span></a>
-    </div>
-    <div class="contents-leaf">
-        <span class="editorial-eyebrow">The returning resident’s edition</span>
-        <h2>In this issue</h2>
-        <p class="contents-intro">Contents continued</p>
+    
         <h3 class="contents-group">Planning &amp; resources</h3>
+        
         <a class="contents-row" href="#checklist"><span class="contents-no">24</span><span>Your interactive planner</span><span class="contents-page" data-page-for="checklist">↗</span></a>
+        
         <a class="contents-row" href="#quiz"><span class="contents-no">25</span><span>Your readiness quiz</span><span class="contents-page" data-page-for="quiz">↗</span></a>
+        
         <a class="contents-row" href="#can-i-live-here"><span class="contents-no">26</span><span>Can I build a life here?</span><span class="contents-page" data-page-for="can-i-live-here">↗</span></a>
+        
         <a class="contents-row" href="#subscribe"><span class="contents-no">27</span><span>Stay connected</span><span class="contents-page" data-page-for="subscribe">↗</span></a>
+        
         <a class="contents-row" href="#sources-title"><span class="contents-no">28</span><span>Sources &amp; references</span><span class="contents-page" data-page-for="sources">↗</span></a>
+        
+        <a class="contents-row" href="#copyright-notice"><span class="contents-no"></span><span>Copyright &amp; intellectual property</span><span class="contents-page" data-page-for="copyright-notice">↗</span></a>
+    
     </div>
 </section>
         <nav aria-label="Returning to Jamaica guide navigation" class="chapter-nav">
@@ -2195,7 +2394,7 @@
                 <div aria-labelledby="rr-process-title" class="process-panel" id="returning-resident">
                     <span class="kicker">Returning Resident concessions, step by step</span>
                     <h3 id="rr-process-title">This is the part people keep asking me about.</h3>
-                    <p>I was asked again yesterday how to get the Returning Resident letter and concessions, so I want this plainly on the page. The concession is handled by the Jamaica Customs Agency, not by your shipper, your broker or somebody's friend who "knows the process."</p>
+                    <p>I was asked again yesterday how to get the Returning Resident letter and concessions, so I want this plainly stated here. The concession is handled by the Jamaica Customs Agency, not by your shipper, your broker or somebody's friend who "knows the process."</p>
                     <div class="process-steps">
                         <article>
                             <span>1</span>
@@ -2256,7 +2455,7 @@
                         <span class="warning-label">Important</span>
                         <strong>Please check again when it is your turn.</strong>
 
-                                             I am documenting the process I am navigating in 2026. Government requirements can change. Use this page to know what to ask, then confirm the current requirement with the authority that actually owns the process.
+                                             I am documenting the process I am navigating in 2026. Government requirements can change. Use this section to know what to ask, then confirm the current requirement with the authority that actually owns the process.
                                         
                     </div>
                 </div>
@@ -3221,7 +3420,7 @@
                         <div aria-label="Independent listing disclosure" class="independence-note" role="note">
                             <strong>For information, not a personal recommendation.</strong>
 
-                                                     I share services I find that may be useful when settling into Jamaica. Unless I specifically say that I have used a company, its inclusion here does not mean I have personally tried, vetted or recommended it. These companies have not paid to be listed on this page. Always check the provider directly for current coverage, prices and terms.
+                                                     I share services I find that may be useful when settling into Jamaica. Unless I specifically say that I have used a company, its inclusion here does not mean I have personally tried, vetted or recommended it. These companies have not paid to be listed in this magazine. Always check the provider directly for current coverage, prices and terms.
                                                             
                                                 
                         </div>
@@ -4310,7 +4509,7 @@
                 <div class="conversation-note">
                     <strong>Why I am including this here:</strong>
 
-                                     this page is not only about forms, shipping and logistics. Returning home also raises bigger questions about affordability, infrastructure, professional opportunity, public systems and whether Jamaica is creating the conditions for its people, including returning residents, to stay and build here.
+                                     this magazine is not only about forms, shipping and logistics. Returning home also raises bigger questions about affordability, infrastructure, professional opportunity, public systems and whether Jamaica is creating the conditions for its people, including returning residents, to stay and build here.
                                         
                                 
                 </div>
@@ -4807,7 +5006,7 @@
                                      Always reconfirm official requirements before paying, shipping or submitting an application.
                                 
                 </div>
-                <p class="small" style="margin:8px 0 0">Government and service information on this page was rechecked against current public sources on 13 September 2026.</p>
+                <p class="small" style="margin:8px 0 0">Government and service information in the original relocation guide was rechecked against current public sources on 13 September 2026.</p>
                 <div class="sources">
                     <a href="https://jca.gov.jm/returning-residents/" rel="noopener" target="_blank">Jamaica Customs: Returning Residents</a>
                     <a href="https://jca.gov.jm/individual/returning-resident-duplicate/motor-vehicle/" rel="noopener" target="_blank">Jamaica Customs: Returning Resident vehicles</a>
@@ -4830,6 +5029,15 @@
                 </div>
             </div>
         </section>
+        <section id="copyright-notice" aria-labelledby="copyright-notice-title">
+            <h2 id="copyright-notice-title">Copyright &amp; Intellectual Property Notice</h2>
+            <p class="rights-owner"><strong>Copyright © 2026 Marsha Kerr Talley. All Rights Reserved.</strong></p>
+            <p><em>Returning to Jamaica — A Living Magazine</em> is an original digital publication created and developed by Marsha Kerr Talley.</p>
+            <p>Its original articles, personal accounts, photography, editorial design, interactive resources, and proprietary source code are protected intellectual property to the extent owned by Marsha Kerr Talley.</p>
+            <p>Readers are encouraged to share links to the publication. Except as permitted by applicable law, unauthorised reproduction, adaptation, redistribution, republication or commercial use of protected material without prior written permission is prohibited.</p>
+            <p>Third-party materials and referenced sources remain the property of their respective rights holders.</p>
+            <p class="rights-brand"><strong>Marsha Kerr Talley</strong><br>Live Inspired | Turning Pain Into Possibility™</p>
+        </section>
         <footer class="site-footer">
             <div class="footer-inner">
                 <div class="social-links">
@@ -4839,17 +5047,7 @@
                     <span aria-hidden="true">·</span>
                     <a href="https://www.silhouettes.com/" rel="noopener" target="_blank">Silhouette's Café</a>
                 </div>
-                <p class="copyright">
-
-
-                                          Copyright © 
-                                    
-                    <span id="currentYear"></span>
-
-                                     Marsha Kerr Talley. All Rights Reserved.
-                                        
-                                
-                </p>
+                <p class="copyright">Copyright © 2026 Marsha Kerr Talley. All Rights Reserved.</p>
                 <nav aria-label="Legal" class="legal-links">
                     <a href="/privacy-policy">Privacy Policy</a>
                     <a href="/shipping-return-policy">Shipping &amp; Return Policy</a>
@@ -4869,7 +5067,7 @@
             $$ = (q, r=source) => [...r.querySelectorAll(q)];
         const labels = {
             introduction: 'Coming home, honestly',
-            series: 'The audio journal',
+            series: 'Audio series — listen to episodes',
             prepare: 'Before you move',
             verify: 'Safety & verification',
             shipping: 'Shipping your belongings',
@@ -4895,7 +5093,8 @@
             quiz: 'Your readiness quiz',
             'can-i-live-here': 'Can I build a life here?',
             subscribe: 'Stay connected',
-            sources: 'Sources & references'
+            sources: 'Sources & references',
+            'copyright-notice': 'Copyright & intellectual property'
         };
         const hero = $('header.hero'),
             heroImage = $('.hero-image img', hero)?.getAttribute('src') || 'https://marshakerrtalley.com/marsha-strike-a-pose.jpg';
@@ -5267,7 +5466,8 @@
                                     "quiz",
                                     "can-i-live-here",
                                     "subscribe",
-                                    "sources"
+                                    "sources",
+                                    "copyright-notice"
                         ]
             ]
 ];
@@ -5354,6 +5554,9 @@
             back.dataset.goto = 'contents';
             back.type = 'button';
             foot.append(back);
+            if (cls.split(/\s+/).includes('cover-letter')) {
+                foot.append(node('span', 'front-copyright', '© 2026 Marsha Kerr Talley'));
+            }
             if (expandedArticles.has(chapter?.id)) {
                 const collapse = articleToggle(chapter.id, true);
                 collapse.className = 'article-collapse-action';
@@ -5595,9 +5798,15 @@
             const c = contentOf(p);
             c.append(node('span', 'eyebrow', 'The returning resident’s edition'),
                 node('h2', '', 'In this issue'));
-            c.append(continued
-                ? node('p', 'contents-continued', 'Contents continued')
-                : node('p', 'contents-deck', 'The practical details. The personal stories. Find the part you need.'));
+            const total = chapterData.filter(ch => ch.id !== 'copyright-notice').length;
+            const overview = node('div', 'toc-overview');
+            const status = node('span', 'toc-status', 'Contents 00/00 · ' + total + ' chapters');
+            const navigation = node('button', 'toc-navigation', 'More contents →');
+            navigation.type = 'button';
+            navigation.disabled = true;
+            navigation.dataset.inactive = 'true';
+            overview.append(status, navigation);
+            c.append(overview);
             return p;
         }
         function makeContentsGroup(page, label, continued=false) {
@@ -5612,12 +5821,13 @@
             a.dataset.goto = ch.id;
             const label = ch.id === 'jamaica-re-colonised' ? ch.title : ch.label;
             // Reserve room for the final page number before calculating the page layout.
-            a.append(node('span', '', String(ch.number).padStart(2, '0')),
+            const number = ch.id === 'copyright-notice' ? '' : String(ch.number).padStart(2, '0');
+            a.append(node('span', '', number),
                 node('span', '', label), node('span', 'toc-folio', '0000'));
             return a;
         }
         function buildContentsPages() {
-            const maxRows = 10;
+            const maxRows = mobile ? 10 : 16;
             const tocLinks = [];
             let page = createContentsPage();
             let rows = 0;
@@ -5652,7 +5862,66 @@
                     tocLinks.push(row);
                 }
             }
+            const leaves = pages.filter(p => p.classList.contains('contents-page'));
+            const total = chapterData.filter(ch => ch.id !== 'copyright-notice').length;
+            leaves.forEach((p, i) => {
+                p.querySelector('.toc-status').textContent =
+                    'Contents ' + (i + 1) + '/' + leaves.length + ' · ' + total + ' chapters';
+            });
             return tocLinks;
+        }
+        function updateContentsNavigation() {
+            const leaves = pages.filter(p => p.classList.contains('contents-page'));
+            const step = mobile || reading ? 1 : 2;
+            leaves.forEach((p, i) => {
+                const button = p.querySelector('.toc-navigation');
+                // All desktop leaves in a visible spread point to the next or previous spread,
+                // never to the other page that is already visible beside them.
+                const start = step === 1 ? i : i - i % 2;
+                const next = start + step;
+                const previous = start - step;
+                const forward = next < leaves.length;
+                const target = forward ? next : previous >= 0 ? previous : -1;
+                button.disabled = target < 0;
+                button.dataset.inactive = String(target < 0);
+                if (target >= 0) {
+                    button.dataset.contentsIndex = String(target);
+                    button.textContent = forward ? 'More contents →' : '← Earlier contents';
+                    button.setAttribute('aria-label', (forward ? 'Go to later' : 'Go to earlier') + ' contents, page ' + (target + 1));
+                } else {
+                    delete button.dataset.contentsIndex;
+                    button.removeAttribute('aria-label');
+                }
+            });
+        }
+        function showContentsPage(index) {
+            const leaves = pages.filter(p => p.classList.contains('contents-page'));
+            const target = leaves[index];
+            if (!target) return;
+            stopVideos();
+            const i = pages.indexOf(target);
+            current = mobile ? i : i - i % 2;
+            render();
+            if (reading) target.scrollIntoView({behavior:'smooth', block:'start'});
+            try { history.replaceState(null, '', '#contents'); } catch {}
+        }
+        function buildCopyrightPage(ch) {
+            const p = createPage(ch, 'rights-page');
+            const c = contentOf(p);
+            c.append(node('span', 'eyebrow', 'Publication details'), node('h2', '', ch.title));
+            pack(ch, ch.units, 'rights-page', p);
+        }
+        function buildEditorialIntro() {
+            const intro = createPage({id:'cover', label:'Marsha Kerr Talley'}, 'editorial-intro');
+            const c = contentOf(intro);
+            c.append(node('span', 'eyebrow', 'A living magazine'),
+                node('h2', '', 'A life rediscovered.'),
+                node('p', 'editorial-intro-deck', 'Stories, discoveries and practical guidance for those returning home.'));
+            const brand = node('div', 'editorial-intro-brand');
+            brand.append(node('p', 'editorial-brand-name', 'Live Inspired'),
+                node('p', 'editorial-brand-line', 'Turning Pain Into Possibility™'),
+                node('p', 'editorial-brand-copyright', '© 2026 Marsha Kerr Talley'));
+            c.append(brand);
         }
         function build() {
             mobile = innerWidth <= 760;
@@ -5671,7 +5940,7 @@
             im.src = heroImage;
             im.alt = 'Marsha Kerr Talley';
             const ct = node('div', 'cover-type');
-            ct.innerHTML = '<span class="eyebrow">A life rediscovered</span><h1>Returning<br>to Jamaica.</h1><p>Stories, discoveries and practical guidance<br>from Marsha Kerr Talley.</p>';
+            ct.innerHTML = '<span class="eyebrow">A life rediscovered</span><h1>Returning<br>to Jamaica.</h1><p class="cover-subtitle">A personal account of coming home, finding my footing and building a life in Jamaica.</p><p class="cover-author">Marsha Kerr Talley</p>';
             pc.append(im, ct);
             const letter = createPage(null, 'cover-letter');
             const hc = $('.hero-copy', hero).cloneNode(true);
@@ -5683,10 +5952,12 @@
                 id: 'cover',
                 label: 'A note from Marsha'
             }, heroUnits, 'cover-letter', letter);
-            // Contents follow the complete opening letter and start on a left page.
-            if (pages.length % 2) {
-                const intro = createPage(null, 'opener');
-                contentOf(intro).append(node('span', 'eyebrow', 'Live Inspired'), node('h2', '', 'Turning Pain Into Possibility™'), node('p', '', 'A personal account of coming home, finding your footing and building a life in Jamaica.'));
+            // Preserve the introductory page on every screen, not only when a spacer is needed.
+            buildEditorialIntro();
+            // On desktop, keep the complete Contents together in a two-page spread.
+            // A quiet facing leaf is necessary only when the front-matter page count is odd.
+            if (!mobile && pages.length % 2) {
+                createPage({id:'cover', label:'Marsha Kerr Talley'}, 'chapter-spacer front-matter-spacer');
             }
             const tocStart = pages.length;
             chapterPages.contents = tocStart;
@@ -5703,6 +5974,10 @@
                     contentOf(spacer).append(node('span', 'chapter-spacer-brand', 'Live Inspired'));
                 }
                 chapterPages[ch.id] = pages.length;
+                if (ch.id === 'copyright-notice') {
+                    buildCopyrightPage(ch);
+                    continue;
+                }
                 opener(ch);
                 const cls = ch.id === 'consultations' ? 'consult-page' : ch.id === 'technical-innovators' ? 'provider-page' : ch.id === 'finding-my-jamaica' ? 'discovery-page' : '';
                 if (ch.id === 'checklist')
@@ -5763,6 +6038,7 @@
             document.getElementById('next').disabled = current + (mobile ? 1 : 2) >= pages.length;
             document.getElementById('pageStatus').textContent = reading ? 'Reading view' : String(current + 1).padStart(2, '0') + (!mobile && current + 1 < pages.length ? ' — ' + String(current + 2).padStart(2, '0') : '') + ' / ' + pages.length;
             updateChapterMenuCurrent();
+            updateContentsNavigation();
         }
         function turn(d) {
             stopVideos();
@@ -5779,8 +6055,8 @@
             const chapter = chapterPages[id] !== undefined ? id : anchorChapter[id];
             const start = id === 'cover' ? 0 : chapterPages[chapter];
             const skipOpener = ['jamaican-yet-a-foreigner','returning-jamaica-27-november-2026'].includes(id) ||
-                (collapsibleArticles.has(chapter) && (mobile || reading)) ||
-                (reading && chapterData.some(ch => ch.id === chapter));
+                ((collapsibleArticles.has(chapter) || chapter === 'series') && (mobile || reading)) ||
+                (reading && chapter !== 'copyright-notice' && chapterData.some(ch => ch.id === chapter));
             const target = skipOpener && start !== undefined ? start + 1 : start;
             if (target === undefined)
                 return;
@@ -5887,6 +6163,11 @@
             const b = e.target.closest('button,a');
             if (!b)
                 return;
+            if (b.dataset.contentsIndex !== undefined) {
+                e.preventDefault();
+                showContentsPage(Number(b.dataset.contentsIndex));
+                return;
+            }
             if (b.dataset.articleToggle) {
                 e.preventDefault();
                 toggleArticle(b.dataset.articleToggle);
