@@ -1726,6 +1726,50 @@
         .chapter-menu-group summary { font-size: 14px; }
     }
 
+
+    /* One table of contents, organised with the same categories as the chapter menu. */
+    .contents-page h2 {
+        font-size: 43px;
+        margin: 12px 0;
+    }
+    .contents-page .contents-deck {
+        font-size: 17px;
+        line-height: 1.35;
+        margin: 0 0 19px;
+    }
+    .contents-page .contents-continued {
+        font: 500 11px/1.4 Manrope, Arial, sans-serif;
+        color: #587472;
+        margin: 0 0 20px;
+    }
+    .contents-page .toc-group {
+        margin: 0 0 16px;
+    }
+    .contents-page .toc-group-title {
+        margin: 0 0 3px;
+        padding: 7px 0;
+        font: 700 11px/1.35 Manrope, Arial, sans-serif;
+        color: #0b5559;
+        letter-spacing: .065em;
+        text-transform: uppercase;
+        border-bottom: 1px solid #a7c5bd;
+    }
+    .contents-page .toc-link {
+        grid-template-columns: 24px minmax(0,1fr) 38px;
+        gap: 8px;
+        padding: 9px 0;
+        overflow-wrap: anywhere;
+    }
+    .contents-page .toc-link:focus-visible {
+        outline: 3px solid #319fa2;
+        outline-offset: 2px;
+    }
+    @media (max-width: 760px) {
+        .contents-page h2 { font-size: 36px; }
+        .contents-page .contents-deck { font-size: 16px; }
+        .contents-page .toc-link { padding: 8px 0; }
+    }
+
 </style>
 </head>
 <body>
@@ -1872,153 +1916,61 @@
                 </div>
             </div>
         </header>
-        <section id="mag-index" class="mag-index" aria-label="Magazine contents">
-            <div class="contents-leaf">
-                <span class="editorial-eyebrow">The returning resident’s edition</span>
-                <h2>In this issue</h2>
-                <p class="contents-intro">
-                    The practical details. The personal stories.
-                    <br>
-                    A life taking shape, one discovery at a time.
-                </p>
-                <h3 class="contents-group">01 / Making the move</h3>
-                <a class="contents-row" href="#introduction">
-                    <span class="contents-no">01</span>
-                    <span>Coming home, honestly</span>
-                    <span class="contents-page" data-page-for="introduction">↗</span>
-                </a>
-                <a class="contents-row" href="#series">
-                    <span class="contents-no">02</span>
-                    <span>The audio journal</span>
-                    <span class="contents-page" data-page-for="series">↗</span>
-                </a>
-                <a class="contents-row" href="#prepare">
-                    <span class="contents-no">03</span>
-                    <span>Before you move</span>
-                    <span class="contents-page" data-page-for="prepare">↗</span>
-                </a>
-                <a class="contents-row" href="#verify">
-                    <span class="contents-no">04</span>
-                    <span>Safety & verification</span>
-                    <span class="contents-page" data-page-for="verify">↗</span>
-                </a>
-                <a class="contents-row" href="#shipping">
-                    <span class="contents-no">05</span>
-                    <span>Shipping your belongings</span>
-                    <span class="contents-page" data-page-for="shipping">↗</span>
-                </a>
-                <a class="contents-row" href="#consultations">
-                    <span class="contents-no">06</span>
-                    <span>Personal relocation support</span>
-                    <span class="contents-page" data-page-for="consultations">↗</span>
-                </a>
-                <a class="contents-row" href="#brokers">
-                    <span class="contents-no">07</span>
-                    <span>Finding a licensed broker</span>
-                    <span class="contents-page" data-page-for="brokers">↗</span>
-                </a>
-                <a class="contents-row" href="#car-import-export">
-                    <span class="contents-no">08</span>
-                    <span>Bringing your car home</span>
-                    <span class="contents-page" data-page-for="car-import-export">↗</span>
-                </a>
-                <a class="contents-row" href="#arrival">
-                    <span class="contents-no">09</span>
-                    <span>Your first days</span>
-                    <span class="contents-page" data-page-for="arrival">↗</span>
-                </a>
-                <a class="contents-row" href="#networking">
-                    <span class="contents-no">10</span>
-                    <span>People & connections</span>
-                    <span class="contents-page" data-page-for="networking">↗</span>
-                </a>
-                <a class="contents-row" href="#getting-around">
-                    <span class="contents-no">11</span>
-                    <span>Getting around</span>
-                    <span class="contents-page" data-page-for="getting-around">↗</span>
-                </a>
-                <a class="contents-row" href="#power">
-                    <span class="contents-no">12</span>
-                    <span>Power & internet</span>
-                    <span class="contents-page" data-page-for="power">↗</span>
-                </a>
-            </div>
-            <div class="contents-leaf">
-                <span class="editorial-eyebrow">Returning to Jamaica</span>
-                <h2>Living the story</h2>
-                <p class="contents-intro">
-                    Find your way to the part you need.
-                    <br>
-                    Every chapter is one click away.
-                </p>
-                <h3 class="contents-group">02 / Building a life</h3>
-                <a class="contents-row" href="#housing">
-                    <span class="contents-no">13</span>
-                    <span>Finding a home</span>
-                    <span class="contents-page" data-page-for="housing">↗</span>
-                </a>
-                <a class="contents-row" href="#costs">
-                    <span class="contents-no">14</span>
-                    <span>Money & the real costs</span>
-                    <span class="contents-page" data-page-for="costs">↗</span>
-                </a>
-                <a class="contents-row" href="#banking">
-                    <span class="contents-no">15</span>
-                    <span>Opening a bank account</span>
-                    <span class="contents-page" data-page-for="banking">↗</span>
-                </a>
-                <a class="contents-row" href="#accent">
-                    <span class="contents-no">16</span>
-                    <span>Accent & belonging</span>
-                    <span class="contents-page" data-page-for="accent">↗</span>
-                </a>
-                <a class="contents-row" href="#living">
-                    <span class="contents-no">17</span>
-                    <span>Making a life here</span>
-                    <span class="contents-page" data-page-for="living">↗</span>
-                </a>
-                <a class="contents-row" href="#finding-my-jamaica">
-                    <span class="contents-no">18</span>
-                    <span>Finding My Jamaica</span>
-                    <span class="contents-page" data-page-for="finding-my-jamaica">↗</span>
-                </a>
-                <a class="contents-row" href="#conversation">
-                    <span class="contents-no">19</span>
-                    <span>The bigger conversation</span>
-                    <span class="contents-page" data-page-for="conversation">↗</span>
-                </a>
-                <a class="contents-row" href="#jamaica-re-colonised">
-                    <span class="contents-no">20</span>
-                    <span>Jamaica, I hate to tell you…</span>
-                    <span class="contents-page" data-page-for="jamaica-re-colonised">↗</span>
-                </a>
-                <a class="contents-row" href="#checklist">
-                    <span class="contents-no">21</span>
-                    <span>Your moving checklist</span>
-                    <span class="contents-page" data-page-for="checklist">↗</span>
-                </a>
-                <a class="contents-row" href="#quiz">
-                    <span class="contents-no">22</span>
-                    <span>Your readiness check</span>
-                    <span class="contents-page" data-page-for="quiz">↗</span>
-                </a>
-                <a class="contents-row" href="#can-i-live-here">
-                    <span class="contents-no">23</span>
-                    <span>Can I build a life here?</span>
-                    <span class="contents-page" data-page-for="can-i-live-here">↗</span>
-                </a>
-                <a class="contents-row" href="#subscribe">
-                    <span class="contents-no">24</span>
-                    <span>Stay connected</span>
-                    <span class="contents-page" data-page-for="subscribe">↗</span>
-                </a>
-                <a class="contents-row" href="#sources-title">
-                    <span class="contents-no">25</span>
-                    <span>Sources & references</span>
-                    <span class="contents-page" data-page-for="sources-title">↗</span>
-                </a>
-            </div>
-        </section>
+        <section class="mag-index" id="mag-index" aria-label="Magazine contents">
+    <div class="contents-leaf">
+        <span class="editorial-eyebrow">The returning resident’s edition</span>
+        <h2>In this issue</h2>
+        <p class="contents-intro">The practical details. The personal stories. Find the part you need.</p>
+        <h3 class="contents-group">Getting started</h3>
+        <a class="contents-row" href="#introduction"><span class="contents-no">01</span><span>Coming home, honestly</span><span class="contents-page" data-page-for="introduction">↗</span></a>
+        <a class="contents-row" href="#series"><span class="contents-no">02</span><span>The audio journal</span><span class="contents-page" data-page-for="series">↗</span></a>
+        <a class="contents-row" href="#prepare"><span class="contents-no">03</span><span>Before you move</span><span class="contents-page" data-page-for="prepare">↗</span></a>
+        <a class="contents-row" href="#verify"><span class="contents-no">04</span><span>Safety &amp; verification</span><span class="contents-page" data-page-for="verify">↗</span></a>
+        <h3 class="contents-group">Shipping &amp; relocation</h3>
+        <a class="contents-row" href="#shipping"><span class="contents-no">05</span><span>Shipping your belongings</span><span class="contents-page" data-page-for="shipping">↗</span></a>
+        <a class="contents-row" href="#consultations"><span class="contents-no">06</span><span>Personal relocation guidance</span><span class="contents-page" data-page-for="consultations">↗</span></a>
+        <a class="contents-row" href="#brokers"><span class="contents-no">07</span><span>Finding a licensed broker</span><span class="contents-page" data-page-for="brokers">↗</span></a>
+        <a class="contents-row" href="#car-import-export"><span class="contents-no">08</span><span>Bringing your car home</span><span class="contents-page" data-page-for="car-import-export">↗</span></a>
+    </div>
+    <div class="contents-leaf">
+        <span class="editorial-eyebrow">The returning resident’s edition</span>
+        <h2>In this issue</h2>
+        <p class="contents-intro">Contents continued</p>
+        <h3 class="contents-group">Settling in</h3>
+        <a class="contents-row" href="#arrival"><span class="contents-no">09</span><span>Your first days</span><span class="contents-page" data-page-for="arrival">↗</span></a>
+        <a class="contents-row" href="#networking"><span class="contents-no">10</span><span>People &amp; connections</span><span class="contents-page" data-page-for="networking">↗</span></a>
+        <a class="contents-row" href="#getting-around"><span class="contents-no">11</span><span>Getting around</span><span class="contents-page" data-page-for="getting-around">↗</span></a>
+        <a class="contents-row" href="#power"><span class="contents-no">12</span><span>Power &amp; internet</span><span class="contents-page" data-page-for="power">↗</span></a>
+        <a class="contents-row" href="#technical-innovators"><span class="contents-no">13</span><span>A personal recommendation</span><span class="contents-page" data-page-for="technical-innovators">↗</span></a>
+        <a class="contents-row" href="#housing"><span class="contents-no">14</span><span>Finding a home</span><span class="contents-page" data-page-for="housing">↗</span></a>
+        <a class="contents-row" href="#costs"><span class="contents-no">15</span><span>Money &amp; the real costs</span><span class="contents-page" data-page-for="costs">↗</span></a>
+        <a class="contents-row" href="#banking"><span class="contents-no">16</span><span>Opening a bank account</span><span class="contents-page" data-page-for="banking">↗</span></a>
+    </div>
+    <div class="contents-leaf">
+        <span class="editorial-eyebrow">The returning resident’s edition</span>
+        <h2>In this issue</h2>
+        <p class="contents-intro">Contents continued</p>
+        <h3 class="contents-group">Life in Jamaica &amp; articles</h3>
+        <a class="contents-row" href="#accent"><span class="contents-no">17</span><span>Accent &amp; belonging</span><span class="contents-page" data-page-for="accent">↗</span></a>
+        <a class="contents-row" href="#jamaican-yet-a-foreigner"><span class="contents-no">18</span><span>Jamaican, Yet a Foreigner?</span><span class="contents-page" data-page-for="jamaican-yet-a-foreigner">↗</span></a>
+        <a class="contents-row" href="#returning-jamaica-27-november-2026"><span class="contents-no">19</span><span>Audio journal · 27 November 2026</span><span class="contents-page" data-page-for="returning-jamaica-27-november-2026">↗</span></a>
+        <a class="contents-row" href="#living"><span class="contents-no">20</span><span>Making a life here</span><span class="contents-page" data-page-for="living">↗</span></a>
+        <a class="contents-row" href="#finding-my-jamaica"><span class="contents-no">21</span><span>Finding My Jamaica</span><span class="contents-page" data-page-for="finding-my-jamaica">↗</span></a>
+        <a class="contents-row" href="#conversation"><span class="contents-no">22</span><span>The bigger conversation</span><span class="contents-page" data-page-for="conversation">↗</span></a>
+        <a class="contents-row" href="#jamaica-re-colonised"><span class="contents-no">23</span><span>Jamaica, I hate to tell you. You have been re-colonised.</span><span class="contents-page" data-page-for="jamaica-re-colonised">↗</span></a>
+    </div>
+    <div class="contents-leaf">
+        <span class="editorial-eyebrow">The returning resident’s edition</span>
+        <h2>In this issue</h2>
+        <p class="contents-intro">Contents continued</p>
+        <h3 class="contents-group">Planning &amp; resources</h3>
+        <a class="contents-row" href="#checklist"><span class="contents-no">24</span><span>Your interactive planner</span><span class="contents-page" data-page-for="checklist">↗</span></a>
+        <a class="contents-row" href="#quiz"><span class="contents-no">25</span><span>Your readiness quiz</span><span class="contents-page" data-page-for="quiz">↗</span></a>
+        <a class="contents-row" href="#can-i-live-here"><span class="contents-no">26</span><span>Can I build a life here?</span><span class="contents-page" data-page-for="can-i-live-here">↗</span></a>
+        <a class="contents-row" href="#subscribe"><span class="contents-no">27</span><span>Stay connected</span><span class="contents-page" data-page-for="subscribe">↗</span></a>
+        <a class="contents-row" href="#sources-title"><span class="contents-no">28</span><span>Sources &amp; references</span><span class="contents-page" data-page-for="sources">↗</span></a>
+    </div>
+</section>
         <nav aria-label="Returning to Jamaica guide navigation" class="chapter-nav">
             <div class="wrap">
                 <a href="#prepare">Prepare</a>
@@ -5638,6 +5590,70 @@
                 r.append(b)
             }
         }
+        function createContentsPage(continued=false) {
+            const p = createPage({id:'contents', label:'Marsha Kerr Talley'}, 'contents-page');
+            const c = contentOf(p);
+            c.append(node('span', 'eyebrow', 'The returning resident’s edition'),
+                node('h2', '', 'In this issue'));
+            c.append(continued
+                ? node('p', 'contents-continued', 'Contents continued')
+                : node('p', 'contents-deck', 'The practical details. The personal stories. Find the part you need.'));
+            return p;
+        }
+        function makeContentsGroup(page, label, continued=false) {
+            const group = node('section', 'toc-group');
+            group.append(node('h3', 'toc-group-title', label + (continued ? ' · continued' : '')));
+            contentOf(page).append(group);
+            return group;
+        }
+        function makeContentsLink(ch) {
+            const a = node('a', 'toc-link');
+            a.href = '#' + ch.id;
+            a.dataset.goto = ch.id;
+            const label = ch.id === 'jamaica-re-colonised' ? ch.title : ch.label;
+            // Reserve room for the final page number before calculating the page layout.
+            a.append(node('span', '', String(ch.number).padStart(2, '0')),
+                node('span', '', label), node('span', 'toc-folio', '0000'));
+            return a;
+        }
+        function buildContentsPages() {
+            const maxRows = 10;
+            const tocLinks = [];
+            let page = createContentsPage();
+            let rows = 0;
+            const nextPage = () => {
+                page = createContentsPage(true);
+                rows = 0;
+            };
+            // Use the exact same categorisation as Chapters. The cover itself precedes the contents.
+            const groups = getChapterMenuGroups(chapterData).map(group => ({
+                label: group.label,
+                entries: group.entries.filter(ch => ch.id !== 'cover')
+            })).filter(group => group.entries.length);
+            for (const group of groups) {
+                // Avoid breaking a category across two pages unless it is too large to fit.
+                if (rows && rows + group.entries.length > maxRows) nextPage();
+                let block = makeContentsGroup(page, group.label);
+                for (let i = 0; i < group.entries.length; i++) {
+                    if (rows >= maxRows) {
+                        nextPage();
+                        block = makeContentsGroup(page, group.label, i > 0);
+                    }
+                    const row = makeContentsLink(group.entries[i]);
+                    block.append(row);
+                    if (overflow(page) && rows > 0) {
+                        row.remove();
+                        if (!block.querySelector('.toc-link')) block.remove();
+                        nextPage();
+                        block = makeContentsGroup(page, group.label, i > 0);
+                        block.append(row);
+                    }
+                    rows++;
+                    tocLinks.push(row);
+                }
+            }
+            return tocLinks;
+        }
         function build() {
             mobile = innerWidth <= 760;
             const width = mobile ? Math.max(290, Math.min(560, innerWidth - 24)) : Math.min(560, Math.floor((innerWidth - 64) / 2));
@@ -5674,11 +5690,7 @@
             }
             const tocStart = pages.length;
             chapterPages.contents = tocStart;
-            const tocPages = Array.from({length: Math.ceil(chapterData.length / 11)}, () => createPage(null, 'contents-page'));
-            tocPages.forEach((p, i) => {
-                p.dataset.chapter = 'contents';
-                contentOf(p).append(node('span', 'eyebrow', 'The returning resident’s edition'), node('h2', '', i ? 'Living the story' : 'In this issue'), node('p', 'contents-deck', i ? 'The people, places and possibilities of a life at home.' : 'The practical details. The personal stories. Find the part you need.'))
-            });
+            const tocLinks = buildContentsPages();
             for (const ch of chapterData) {
                 // A chapter always opens on the left, with its content opposite.
                 // Finish the previous spread instead of dropping the introduction.
@@ -5712,12 +5724,9 @@
                     id: 'colophon',
                     label: 'Stay connected'
                 }, flatten(originalFooter), 'colophon', end);
-            chapterData.forEach((ch, i) => {
-                const a = node('a', 'toc-link');
-                a.href = '#' + ch.id;
-                a.dataset.goto = ch.id;
-                a.append(node('span', '', String(i + 1).padStart(2, '0')), node('span', '', ch.label), node('span', '', String(chapterPages[ch.id] + 1).padStart(2, '0')));
-                contentOf(tocPages[Math.floor(i / 11)]).append(a)
+            // Resolve folios only after all chapters have been paginated, including expanded articles.
+            tocLinks.forEach(a => {
+                a.querySelector('.toc-folio').textContent = String(chapterPages[a.dataset.goto] + 1).padStart(2, '0');
             });
             pages.forEach((p, i) => {
                 p.dataset.page = i + 1;
