@@ -633,39 +633,16 @@
         margin:10px 0 18px
     }
 
-    .video-card .video-thumbnail {
-        position: relative;
+    .page .video-card iframe {
         display: block;
-        text-decoration:none
-    }
-
-    .video-card img {
-        margin: 0;
+        width: 100%;
         height: 205px;
-        object-fit: cover;
-        background:#123436
+        border: 0;
+        background: #123436;
     }
 
-    .video-card.portrait img {
+    .page .video-card.portrait iframe {
         height: 300px;
-        object-fit: cover;
-        object-position:center
-    }
-
-    .video-card .play-mark {
-        position: absolute;
-        left: 50%;
-        top: 50%;
-        transform: translate(-50%, -50%);
-        border-radius: 50%;
-        background: #ffffffed;
-        color: #0c5559;
-        width: 54px;
-        height: 54px;
-        display: grid;
-        place-items: center;
-        font-size: 21px;
-        box-shadow:0 2px 15px #0003
     }
 
     .video-card .video-caption {
@@ -1889,10 +1866,11 @@
         margin: 0 0 17px;
     }
     .cover-type .cover-author {
-        font-size: 16px;
-        font-weight: 700;
-        line-height: 1.35;
-        letter-spacing: .025em;
+        font-family: 'Cormorant Garamond', Georgia, serif;
+        font-size: 23px;
+        font-weight: 600;
+        line-height: 1.2;
+        letter-spacing: .01em;
         margin: 0;
     }
     .cover-photo:after {
@@ -1939,7 +1917,7 @@
     }
     @media (max-width: 760px) {
         .cover-type .cover-subtitle { font-size: 13px; }
-        .cover-type .cover-author { font-size: 15px; }
+        .cover-type .cover-author { font-size: 21px; }
         .editorial-intro h2 { font-size: 39px; }
         .editorial-intro .editorial-intro-deck { font-size: 15px; }
     }
@@ -4427,7 +4405,7 @@
                 <figure class="discovery-film">
                     <iframe title="Finding My Jamaica — a beautiful spot in Ocho Rios" src="https://www.youtube.com/embed/A9JnvSVPDs4?playsinline=1&amp;enablejsapi=1" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                     <figcaption>
-                        <a href="https://www.youtube.com/shorts/A9JnvSVPDs4" target="_blank" rel="noopener">Watch my Ocho Rios discovery on YouTube ↗</a>
+                        Watch my Ocho Rios discovery.
                     </figcaption>
                 </figure>
             </div>
@@ -5188,34 +5166,35 @@
                 portrait = ['OfTqqoHgq2Y', 'A9JnvSVPDs4'].includes(id),
                 card = node('figure', 'video-card' + (portrait ? ' portrait' : ''));
             card.dataset.videoId = id;
-            const a = node('a', 'video-thumbnail');
-            a.href = 'https://www.youtube.com/watch?v=' + id;
-            a.target = '_blank';
-            a.rel = 'noopener';
-            a.setAttribute('aria-label', 'Watch ' + (frame.title || 'video') + ' on YouTube');
-            const img = node('img');
-            img.loading = 'lazy';
-            img.decoding = 'async';
-            img.src = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg';
-            img.alt = frame.title || 'YouTube video';
-            const play = node('span', 'play-mark', '▶');
-            play.setAttribute('aria-hidden', 'true');
-            a.append(img, play);
-            card.append(a, node('figcaption', 'video-caption', frame.title || 'Watch the video'));
+
+            // Retain the original YouTube iframe, including permissions and title.
+            // Set its source only after pagination, when the page/slide is visible.
+            const player = plainClone(frame);
+            player.removeAttribute('src');
+            player.dataset.inlineSrc = src;
+            player.setAttribute('loading', 'lazy');
+            player.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+            player.setAttribute('allowfullscreen', '');
+            card.append(player, node('figcaption', 'video-caption', frame.title || 'Watch the video'));
             const opts = node('div', 'video-options'),
-                link = node('a', '', 'Watch on YouTube ↗');
-            link.href = a.href;
+                link = node('a', '', 'Watch on YouTube if the video won’t play ↗');
+            link.href = 'https://www.youtube.com/watch?v=' + id;
             link.target = '_blank';
             link.rel = 'noopener';
             opts.append(link);
-            if (/^https?:$/.test(location.protocol)) {
-                const b = node('button', '', 'Play in magazine');
-                b.type = 'button';
-                b.dataset.playVideo = id;
-                opts.append(b)
-            }
             card.append(opts);
             return card;
+        }
+        function syncInlineVideos() {
+            book.querySelectorAll('iframe[data-inline-src]').forEach(frame => {
+                const visible = !frame.closest('.page[hidden], .slide:not(.active)');
+                if (visible && !frame.hasAttribute('src')) {
+                    frame.setAttribute('src', frame.dataset.inlineSrc);
+                } else if (!visible && frame.hasAttribute('src')) {
+                    // Unload an off-page or inactive-slide player to stop its audio.
+                    frame.removeAttribute('src');
+                }
+            });
         }
         function makeGallery(el) {
             const f = node('figure', 'gallery');
@@ -6023,6 +6002,7 @@
         }
         function stopVideos() {
             book.querySelectorAll('video,audio').forEach(v => v.pause());
+            book.querySelectorAll('iframe[data-inline-src][src]').forEach(frame => frame.removeAttribute('src'));
             const d = document.getElementById('mediaDialog');
             if (d.open)
                 d.close();
@@ -6034,6 +6014,7 @@
                 p.hidden = !visible;
                 p.inert = !visible
             });
+            syncInlineVideos();
             document.getElementById('previous').disabled = current === 0;
             document.getElementById('next').disabled = current + (mobile ? 1 : 2) >= pages.length;
             document.getElementById('pageStatus').textContent = reading ? 'Reading view' : String(current + 1).padStart(2, '0') + (!mobile && current + 1 < pages.length ? ' — ' + String(current + 2).padStart(2, '0') : '') + ' / ' + pages.length;
@@ -6091,74 +6072,6 @@
                 focus.focus({preventScroll: reading});
             }
         }
-        let ytPromise;
-        function youtubeAPI() {
-            if (window.YT?.Player)
-                return Promise.resolve(window.YT);
-            if (!ytPromise)
-                ytPromise = new Promise((resolve, reject) => {
-                    const script = document.createElement('script');
-                    script.src = 'https://www.youtube.com/iframe_api';
-                    script.onerror = reject;
-                    window.onYouTubeIframeAPIReady = () => resolve(window.YT);
-                    document.head.append(script);
-                    setTimeout(() => {
-                        if (!window.YT?.Player)
-                            reject(new Error('Player not available'))
-                    }, 10000)
-                });
-            return ytPromise
-        }
-        async function playVideo(id) {
-            const d = document.getElementById('mediaDialog'),
-                area = document.getElementById('mediaArea');
-            d.classList.remove('chart-dialog');
-            d.querySelector('.dialog-close').setAttribute('aria-label','Close video');
-            area.replaceChildren(node('p', '', 'Loading the video…'));
-            d.showModal();
-            const fail = () => {
-                if (!d.open)
-                    return;
-                const box = node('div', 'media-error');
-                box.append(node('h3', '', 'Continue watching on YouTube'), node('p', '', 'This viewing environment is not allowing embedded playback. You can watch the same video directly on YouTube.'));
-                const a = node('a', 'primary-link', 'Watch on YouTube ↗');
-                a.href = 'https://www.youtube.com/watch?v=' + id;
-                a.target = '_blank';
-                a.rel = 'noopener';
-                box.append(a);
-                area.replaceChildren(box)
-            };
-            try {
-                const YT = await youtubeAPI();
-                if (!d.open)
-                    return;
-                const holder = node('div');
-                holder.id = 'ytPlayer';
-                area.replaceChildren(holder);
-                new YT.Player(holder, {
-                    videoId: id,
-                    host: 'https://www.youtube.com',
-                    playerVars: {
-                        playsinline: 1,
-                        origin: location.origin
-                    },
-                    events: {
-                        onReady: e => {
-                            if (d.open)
-                                e.target.playVideo()
-                        },
-                        onError: fail
-                    }
-                });
-                const a = node('a', 'primary-link', 'Watch on YouTube ↗');
-                a.href = 'https://www.youtube.com/watch?v=' + id;
-                a.target = '_blank';
-                a.rel = 'noopener';
-                area.append(a)
-            } catch {
-                fail()
-            }
-        }
         document.addEventListener('click', e => {
             const b = e.target.closest('button,a');
             if (!b)
@@ -6206,10 +6119,6 @@
                 dialog.showModal();
                 return;
             }
-            if (b.dataset.playVideo) {
-                playVideo(b.dataset.playVideo);
-                return
-            }
             if (b.classList.contains('dialog-close')) {
                 const dialog = b.closest('dialog');
                 dialog.close();
@@ -6225,6 +6134,7 @@
                     s.classList.toggle('active', i === index);
                     s.querySelectorAll('video').forEach(v => v.pause())
                 });
+                syncInlineVideos();
                 gallery.querySelector('.gallery-count').textContent = (index + 1) + ' / ' + slides.length;
                 gallery.querySelectorAll('[data-slide-to]').forEach((d, i) => d.setAttribute('aria-current', String(i === index)));
                 return
