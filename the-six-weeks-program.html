@@ -1,720 +1,255 @@
 <!DOCTYPE html>
+<!-- FULL COPYRIGHT & INTELLECTUAL PROPERTY NOTICE (also reproduced in the visible footer)
+Copyright & Intellectual Property Notice
+© 2026 Marsha Kerr Talley. All rights reserved.
+This programme is an original educational resource conceived, designed and developed by Marsha Kerr Talley, drawing upon her professional expertise, educational philosophy, instructional practice and experience working with diverse learners.
+While digital development tools have been used to support its technical implementation, the programme's original human-authored content, instructional design, creative direction and educational architecture remain the intellectual property of Marsha Kerr Talley, to the extent protected by applicable law.
+Access to this programme does not constitute a transfer of ownership, intellectual property rights or permission to reproduce, adapt, redistribute or commercialise the programme.
+No individual, school, college, university, organisation or institution may, without prior written authorisation:
+Copy, clone, reproduce or substantially replicate protected elements of the programme.
+Use artificial intelligence to recreate, extract, adapt or duplicate its protected content or original design.
+Remove, obscure or replace copyright notices, authorship attribution or branding.
+Rebrand, distribute, resell or present the programme as their own work.
+Incorporate protected programme content into another platform, product, training programme or institutional resource.
+Use the programme's protected content or source code for AI training, model development or automated reproduction.
+Permission to access or use this programme is limited, non-exclusive, non-transferable and subject to the conditions established by its creator.
+Sharing a link does not grant permission to reproduce, modify, distribute or commercially exploit the programme.
+All rights not expressly granted are reserved.
+For institutional licensing, authorised reproduction, professional collaboration or commercial use, please contact Marsha Kerr Talley through info@marshakerrtalley.com.
+Permitted learning use and third-party rights
+Participants may access the official programme and print or save personal learning records and resources expressly provided for printing, for their intended educational use. This does not grant permission to reproduce the platform or distribute its protected materials beyond that permission. Statutory exceptions remain unaffected.
+Third-party films, materials and recommendations remain subject to their respective owners' rights.
+-->
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-  <meta content="A six-week educational emotional healing and preventive wellbeing programme with Marsha Kerr Talley. Understand patterns, stress, boundaries and healthier ways of relating to yourself and others." name="description"/>
-  <title>
-   The Great Reset - 6-Week Emotional Healing Programme | Marsha Kerr Talley
-  </title>
-  <style>
-   :root{--teal:#319fa2;--aqua:#2fe2dd;--deep:#056367;--ink:#242424;--muted:#5d6666;--pale:#f3fbfb;--line:#dceeee;--white:#fff;--shadow:0 18px 50px rgba(5,99,103,.12)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.65}a{color:inherit}.wrap{max-width:1100px;margin:auto;padding-left:24px;padding-right:24px}.section{padding:72px 0}.eyebrow{margin:0 0 8px;color:var(--deep);font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.section-title{margin:0 0 16px;color:var(--deep);font-size:clamp(30px,4vw,46px);line-height:1.12}.lead{font-size:clamp(18px,2vw,21px);max-width:800px;color:#3c4444}.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:750;border:2px solid var(--deep);transition:.2s}.btn-primary{background:var(--deep);color:#fff}.btn-secondary{background:#fff;color:var(--deep)}.btn:hover{transform:translateY(-1px)}
-.site-header{background:#fff;border-bottom:1px solid #e6f2f2}.header-inner{max-width:1200px;margin:auto;padding:20px 16px 12px;display:flex;flex-direction:column;align-items:center}.logo{max-width:220px;width:100%;height:auto;display:block;margin:0 auto 12px}.main-nav ul{list-style:none;padding:0;margin:0;display:flex;gap:28px;flex-wrap:wrap;justify-content:center;font-size:14px;letter-spacing:.08em;text-transform:uppercase}.main-nav a{text-decoration:none}.main-nav a:hover{color:var(--deep)}
-.jumpbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}.jumpbar-inner{max-width:1100px;margin:auto;padding:10px 18px;display:flex;gap:8px;overflow:auto;white-space:nowrap}.jumpbar a{text-decoration:none;color:var(--deep);font-size:13px;font-weight:750;padding:7px 12px;border-radius:999px}.jumpbar a:hover{background:var(--pale)}
-.hero{padding:68px 0 54px;background:linear-gradient(135deg,rgba(49,159,162,.11),rgba(47,226,221,.08) 52%,#fff 52%)}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}.hero h1{margin:8px 0 18px;color:var(--deep);font-size:clamp(40px,6vw,68px);line-height:1.02;letter-spacing:-.03em}.hero-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:var(--shadow)}.hero-card strong{color:var(--deep)}.micro{font-size:13px;color:var(--muted)}
-.quote{max-width:900px;margin:auto;padding:36px;background:linear-gradient(135deg,rgba(49,159,162,.12),rgba(47,226,221,.12));border-radius:22px;text-align:center;font-size:clamp(20px,2.4vw,26px);font-weight:650}.quote span{display:block;margin-top:10px;color:var(--deep);font-size:17px}
-.two-col{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:start}.card{border:1px solid rgba(5,99,103,.20);border-radius:20px;padding:26px;background:#fff}.soft{background:var(--pale)}.card h3{margin-top:0;color:var(--deep)}
-.men-callout{background:#172728;color:#fff}.men-callout .section-title,.men-callout .eyebrow{color:#8ef0ec}.men-callout .lead{color:#e9f4f4}.men-callout strong{color:#fff}.men-points{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}.men-point{padding:22px;border:1px solid rgba(255,255,255,.16);border-radius:18px;background:rgba(255,255,255,.05)}.men-point h3{margin:0 0 8px;color:#fff;font-size:19px}.men-point p{margin:0;color:#d9e6e6;font-size:15px}
-.video-wrap{max-width:850px;margin:28px auto 0;aspect-ratio:16/9;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);background:#000}.video-wrap iframe{width:100%;height:100%;border:0}
-.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.goal{border:1.5px solid rgba(5,99,103,.28);border-radius:18px;padding:22px}.goal h3{color:var(--deep);font-size:18px;margin:0 0 8px}.goal p{margin:0;font-size:15px;color:#454d4d}
-.weeks{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.week{padding:24px;border-radius:18px;background:#fff;border:1px solid var(--line)}.week-num{display:inline-block;margin-bottom:12px;color:var(--deep);font-size:12px;font-weight:850;letter-spacing:.1em;text-transform:uppercase}.week h3{margin:0 0 8px;font-size:19px}.week p{margin:0;color:#555;font-size:15px}
-.options{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.option{border:1.5px solid rgba(5,99,103,.24);border-radius:20px;padding:25px;position:relative}.option.featured{border:2px solid var(--deep);background:rgba(49,159,162,.08)}.badge{position:absolute;right:14px;top:14px;background:var(--deep);color:#fff;border-radius:999px;padding:5px 9px;font-size:11px;font-weight:800}.option h3{color:var(--deep);margin:0 0 8px}.option ul{padding-left:20px}.option .micro{margin-top:16px}
-.book-cta{display:grid;grid-template-columns:.75fr 1.25fr;gap:36px;align-items:center;background:#101a1b;color:#fff;border-radius:26px;padding:34px}.book-cta img{max-width:270px;width:100%;border-radius:6px;display:block;margin:auto;box-shadow:0 18px 40px rgba(0,0,0,.28)}.book-cta h2{color:#fff;margin-top:0}.book-cta p{color:#e5eeee}
-.capture{background:linear-gradient(135deg,var(--deep),#0a7f82);color:#fff;border-radius:26px;padding:36px}.capture h2{margin:0 0 10px}.capture p{max-width:720px}.capture-form{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;margin-top:22px}.capture-form input{min-height:48px;border:0;border-radius:999px;padding:0 18px;font:inherit}.capture-form button{min-height:48px;border:0;border-radius:999px;padding:0 22px;background:#fff;color:var(--deep);font-weight:800;cursor:pointer}.capture-note{font-size:12px;color:#d9f3f2;margin-top:10px}
-.faq-list{max-width:850px;margin:auto}.faq-list details{border-bottom:1px solid var(--line);padding:18px 0}.faq-list summary{cursor:pointer;color:var(--deep);font-weight:750;font-size:18px}.faq-list p{color:#4b5353}.faq-float{position:fixed;right:20px;bottom:20px;z-index:30;background:var(--deep);color:#fff;border:0;border-radius:999px;padding:13px 18px;font-weight:800;box-shadow:0 10px 30px rgba(5,99,103,.28);cursor:pointer}.faq-panel{position:fixed;right:20px;bottom:76px;width:min(360px,calc(100vw - 40px));max-height:68vh;overflow:auto;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow);z-index:31;display:none}.faq-panel.open{display:block}.faq-panel h3{margin-top:0;color:var(--deep)}.faq-panel a{color:var(--deep);font-weight:750}.faq-close{float:right;border:0;background:none;font-size:22px;cursor:pointer}
-.site-footer{background:#fff;border-top:1px solid #eee;padding:40px 24px 32px;text-align:center}.social-links{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}.footer-links{display:flex;justify-content:center;gap:28px;flex-wrap:wrap}.footer-links a{color:var(--teal);text-decoration:none}.copyright{color:#666;font-size:14px}
-@media(max-width:900px){.hero-grid,.two-col,.book-cta{grid-template-columns:1fr}.grid4{grid-template-columns:repeat(2,1fr)}.weeks,.options,.men-points{grid-template-columns:1fr 1fr}.capture-form{grid-template-columns:1fr}.hero{background:linear-gradient(135deg,rgba(49,159,162,.11),rgba(47,226,221,.08))}}
-@media(max-width:600px){.section{padding:54px 0}.wrap{padding-left:18px;padding-right:18px}.grid4,.weeks,.options,.men-points{grid-template-columns:1fr}.hero{padding-top:48px}.hero-card{padding:22px}.book-cta{padding:24px}.capture{padding:26px}.jumpbar-inner{justify-content:flex-start}.faq-float{right:14px;bottom:14px}}
-  </style>
- </head>
- <body>
-  <header class="site-header">
-   <div class="header-inner">
-    <a href="index.html">
-     <img alt="Marsha Kerr Talley – Live Inspired" class="logo" src="MKT-logo-3.png"/>
-    </a>
-    <nav aria-label="Main navigation" class="main-nav">
-     <ul>
-      <li>
-       <a href="index.html" style="color:#056367;font-weight:700">
-        Home
-       </a>
-      </li>
-      <li>
-       <a href="work-with-me.html">
-        Work With Me
-       </a>
-      </li>
-      <li>
-       <a href="books.html">
-        Books
-       </a>
-      </li>
-      <li>
-       <a href="podcast.html">
-        Podcast
-       </a>
-      </li>
-      <li>
-       <a href="reflections.html">
-        Reflections
-       </a>
-      </li>
-     </ul>
-    </nav>
-   </div>
-  </header>
-  <nav aria-label="Programme page navigation" class="jumpbar">
-   <div class="jumpbar-inner">
-    <a href="#start">
-     Start Here
-    </a>
-    <a href="#men">
-     For Men
-    </a>
-    <a href="#programme">
-     The 6 Weeks
-    </a>
-    <a href="#video">
-     Watch
-    </a>
-    <a href="#options">
-     Ways to Join
-    </a>
-    <a href="#book">
-     The Book
-    </a>
-    <a href="#faq">
-     FAQ
-    </a>
-   </div>
-  </nav>
-  <main>
-   <section class="hero" id="start">
-    <div class="wrap hero-grid">
-     <div>
-      <p class="eyebrow">
-       A 6-Week Emotional Healing Programme
-      </p>
-      <h1>
-       The Great Reset
-      </h1>
-      <p style="margin:-8px 0 16px;color:#056367;font-size:clamp(21px,2.6vw,30px);font-weight:800;line-height:1.25">
-       Unlearn the chaos. Break the patterns. Choose differently.
-      </p>
-      <p class="lead">
-       You can look strong and still be hurting. Some pain becomes the way you live, love, react, choose partners, protect yourself, or keep pushing through.
-       <strong>
-        The Great Reset
-       </strong>
-       creates space to recognise what you are carrying, understand the patterns it may have shaped, and begin choosing differently.
-      </p>
-      <div class="btns">
-       <a class="btn btn-primary" href="#options">
-        Explore the 6-Week Programme
-       </a>
-       <a class="btn btn-secondary" href="books.html">
-        Start with the Book
-       </a>
-      </div>
-      <p class="micro">
-       Educational support and guided reflection. This programme is not psychotherapy, diagnosis, or medical treatment.
-      </p>
-     </div>
-     <aside class="hero-card">
-      <p class="eyebrow">
-       Turning Pain Into Possibility™
-      </p>
-      <h2 style="color:#056367;margin:6px 0 12px;font-size:30px">
-       Healing is not only about what happened to you.
-      </h2>
-      <p>
-       It is also about noticing what familiar and deciding what who you want to be.
-      </p>
-      <p>
-       <strong>
-        You do not have to wait until everything falls apart to do something different.
-       </strong>
-      </p>
-      <a class="btn btn-primary" href="mailto:info@marshakerrtalley.com?subject=Six-Week%20Emotional%20Healing%20Programme">
-       Ask Me About the Programme
-      </a>
-     </aside>
-    </div>
-   </section>
-   <section class="section">
-    <div class="wrap">
-     <div class="quote">
-      “You can survive a difficult environment and still behave like you are in that same place everywhere you go.”
-      <span>
-       Awareness gives you the opportunity to make better life choices.
-      </span>
-     </div>
-    </div>
-   </section>
-   <section class="section men-callout" id="men">
-    <div class="wrap">
-     <p class="eyebrow">
-      Men need emotional healing too.
-     </p>
-     <h2 class="section-title">
-      When chaos feels familiar, peace can feel unfamiliar.
-     </h2>
-     <p class="lead">
-      Some people grew up in homes where shouting, fighting, insults, instability, emotional distance, or physical aggression were part of everyday life. When that is what love looked like early on, conflict can become familiar — even when it hurts. A calm relationship may feel strange. Intensity may be mistaken for connection. Being cursed at, controlled, hit, rejected, or repeatedly pulled into conflict may be normalised instead of recognised as harmful.
-     </p>
-     <p class="lead">
-      <strong>
-       This does not mean every man with a difficult childhood will repeat those patterns.
-      </strong>
-      It means our early environments can influence familiarity, what we tolerate, how we protect ourselves, and what we expect from relationships.
-     </p>
-     <div class="men-points">
-      <div class="men-point">
-       <h3>
-        You may have learned to survive, not to process your emotions.
-       </h3>
-       <p>
-        Silence can be camouflaged as strength. Anger can cover grief, fear, shame, rejection, loneliness, or hurt that never had anywhere safe to go.
-       </p>
-      </div>
-      <div class="men-point">
-       <h3>
-        You deserve to be seen too.
-       </h3>
-       <p>
-        Men are often expected to provide, perform, protect, and keep moving. That does not remove the need to be heard, understood, supported, and treated with care.
-       </p>
-      </div>
-      <div class="men-point">
-       <h3>
-        Support does not have to look one way.
-       </h3>
-       
-      </div>
-     </div>
-     <div class="btns">
-      <a class="btn btn-primary" href="mailto:info@marshakerrtalley.com?subject=I%20want%20to%20know%20more%20about%20the%206-week%20programme" style="background:#fff;color:#056367;border-color:#fff">
-       Talk to Marsha About the Programme
-      </a>
-     </div>
-    </div>
-   </section>
-   <section class="section" id="video">
-    <div class="wrap" style="text-align:center">
-     <p class="eyebrow">
-      A few minutes with Marsha
-     </p>
-     <h2 class="section-title">
-      Start the conversation here.
-     </h2>
-     <p class="lead" style="margin-left:auto;margin-right:auto">
-      Watch this short video, then decide whether you want to begin with the book or explore guided support through the six-week programme.
-     </p>
-     <div class="video-wrap">
-      <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" loading="lazy" src="https://www.youtube.com/embed/0MHs2WVPYAg" title="Emotional healing with Marsha Kerr Talley">
-      </iframe>
-     </div>
-    </div>
-   </section>
-   <section class="section" style="background:#fbfefe">
-    <div class="wrap">
-     <p class="eyebrow">
-      What we work toward
-     </p>
-     <h2 class="section-title">
-      Primary goals for emotional healing
-     </h2>
-     <div class="grid4">
-      <div class="goal">
-       <h3>
-        Understand Past Experiences
-       </h3>
-       <p>
-        Notice how difficult experiences may still influence your stress responses, relationships, choices, and sense of self.
-       </p>
-      </div>
-      <div class="goal">
-       <h3>
-        Recognise Familiar Patterns
-       </h3>
-       <p>
-        Identify behaviours, triggers, relationship dynamics, and coping strategies that may once have protected you but no longer serve you.
-       </p>
-      </div>
-      <div class="goal">
-       <h3>
-        Build Healthier Relationships
-       </h3>
-       <p>
-        Strengthen communication, boundaries, emotional awareness, and your ability to recognise connection that does not require chaos.
-       </p>
-      </div>
-      <div class="goal">
-       <h3>
-        Reconnect With Yourself
-       </h3>
-       <p>
-        Develop greater self-awareness, self-respect, regulation, and intentionality about the life you want to build.
-       </p>
-      </div>
-     </div>
-    </div>
-   </section>
-   <section class="section" id="programme">
-    <div class="wrap">
-     <p class="eyebrow">
-      The Great Reset • 6 Weeks
-     </p>
-     <h2 class="section-title">
-      Six weeks to understand the patterns — and begin choosing differently.
-     </h2>
-     <p class="lead">
-      This programme is for adults who may be functioning, capable, and outwardly strong while carrying internal strain. It combines emotional awareness, guided reflection, stress literacy, self-leadership, boundaries, and practical application — including how to
-      <strong>
-       sustain yourself under pressure
-      </strong>
-      without automatically returning to familiar unhealthy patterns.
-     </p>
-     <div class="weeks" style="margin-top:30px">
-      <div class="week">
-       <span class="week-num">
-        Week 1
-       </span>
-       <h3>
-        Understanding Stress, Pain &amp; the Body
-       </h3>
-       <p>
-        Explore how sustained stress and difficult experiences can affect the nervous system, energy, reactions, and decision-making.
-       </p>
-      </div>
-      <div class="week">
-       <span class="week-num">
-        Week 2
-       </span>
-       <h3>
-        Triggers, Familiarity &amp; Early Warning Signs
-       </h3>
-       <p>
-        Recognise emotional triggers, stress signals, and patterns that may feel normal because they are familiar.
-       </p>
-      </div>
-      <div class="week">
-       <span class="week-num">
-        Week 3
-       </span>
-       <h3>
-        Regulation, Recovery &amp; Emotional Awareness
-       </h3>
-       <p>
-        Learn practical ways to pause, regulate, name what is happening internally, and respond with greater intention.
-       </p>
-      </div>
-      <div class="week">
-       <span class="week-num">
-        Week 4
-       </span>
-       <h3>
-        Boundaries, Relationships &amp; Self-Leadership
-       </h3>
-       <p>
-        Examine what you tolerate, how you communicate, and how healthier boundaries can reduce depletion and repeated conflict.
-       </p>
-      </div>
-      <div class="week">
-       <span class="week-num">
-        Week 5
-       </span>
-       <h3>
-        Identity, Values &amp; Healthier Choices
-       </h3>
-       <p>
-        Reconnect with values, self-respect, purpose, and the kind of relationships and life you want to create.
-       </p>
-      </div>
-      <div class="week">
-       <span class="week-num">
-        Week 6
-       </span>
-       <h3>
-        Integration: Turning Pain Into Possibility™
-       </h3>
-       <p>
-        Create a personal plan for continuing the work, recognising old patterns sooner, and choosing healthier responses over time.
-       </p>
-      </div>
-     </div>
-     <div class="two-col" style="margin-top:34px">
-      <div class="card soft">
-       <h3>
-        What the programme includes
-       </h3>
-       <ul>
-        <li>
-         Structured weekly sessions or guided programme access
-        </li>
-        <li>
-         Practical exercises and reflection prompts
-        </li>
-        <li>
-         Tools for stress awareness and regulation
-        </li>
-        <li>
-         Relationship, boundary, and pattern-awareness work
-        </li>
-        <li>
-         Resources to support continued practice after the six weeks
-        </li>
-        <li>
-         Certificate of Completion
-        </li>
-       </ul>
-      </div>
-      <div class="card">
-       <h3>
-        Important scope
-       </h3>
-       <p>
-        This is an
-        <strong>
-         educational personal-development and preventive wellbeing programme
-        </strong>
-        . It is not therapy, counselling, crisis care, medical treatment, or a substitute for a licensed mental-health professional.
-       </p>
-       <p>
-        If your needs fall outside the programme's scope, seeking appropriately qualified clinical or emergency support is the right next step.
-       </p>
-      </div>
-     </div>
-    </div>
-   </section>
-   <section class="section" id="options" style="background:#fbfefe">
-    <div class="wrap">
-     <p class="eyebrow">
-      Choose your level of support
-     </p>
-     <h2 class="section-title">
-      Ways to join
-     </h2>
-     <p class="lead">
-      You do not have to decide everything before reaching out. Start where you feel most comfortable.
-     </p>
-     <div class="options" style="margin-top:28px">
-      <div class="option">
-       <h3>
-        Programme Access
-       </h3>
-       <p>
-        For independent learners who want a clear six-week structure.
-       </p>
-       <ul>
-        <li>
-         Six-week guided structure
-        </li>
-        <li>
-         Weekly activities and reflection prompts
-        </li>
-        <li>
-         Practical tools and resources
-        </li>
-        <li>
-         Certificate of Completion
-        </li>
-       </ul>
-       <a class="btn btn-secondary" href="mailto:info@marshakerrtalley.com?subject=Programme%20Access%20-%20Six-Week%20Emotional%20Healing">
-        Ask About Access
-       </a>
-       <p class="micro">
-        Educational support only.
-       </p>
-      </div>
-      <div class="option featured">
-       <span class="badge">
-        Recommended
-       </span>
-       <h3>
-        Small Group Cohort
-       </h3>
-       <p>
-        For people who want live guidance, shared learning, and accountability.
-       </p>
-       <ul>
-        <li>
-         Six-week cohort experience
-        </li>
-        <li>
-         Weekly live remote sessions
-        </li>
-        <li>
-         Guided reflection toolkit
-        </li>
-        <li>
-         Practical regulation and pattern-awareness tools
-        </li>
-        <li>
-         Certificate of Completion
-        </li>
-       </ul>
-       <a class="btn btn-primary" href="mailto:info@marshakerrtalley.com?subject=Small%20Group%20Cohort%20-%20Six-Week%20Emotional%20Healing">
-        Join the Interest List
-       </a>
-       <p class="micro">
-        Educational support only.
-       </p>
-      </div>
-      <div class="option">
-       <h3>
-        Programme + 1:1 Support
-       </h3>
-       <p>
-        For more personalised guided reflection alongside the six-week structure.
-       </p>
-       <ul>
-        <li>
-         Six-week programme access
-        </li>
-        <li>
-         Two 1:1 guided support sessions
-        </li>
-        <li>
-         Additional reflective resources where appropriate
-        </li>
-        <li>
-         Personalised continuation plan
-        </li>
-        <li>
-         Certificate of Completion
-        </li>
-       </ul>
-       <a class="btn btn-secondary" href="mailto:info@marshakerrtalley.com?subject=Programme%20Plus%201-to-1%20Support">
-        Ask About 1:1 Support
-       </a>
-       <p class="micro">
-        Educational support only; not psychotherapy.
-       </p>
-      </div>
-     </div>
-    </div>
-   </section>
-   <section class="section" id="book">
-    <div class="wrap">
-     <div class="book-cta">
-      <div>
-       <img alt="Healing from Emotional Traumas by Marsha Kerr Talley" src="healing-from-emotional-traumas.jpg"
-        />"/>
-      </div>
-      <div>
-       <p class="eyebrow" style="color:#8ef0ec">
-        Prefer to begin privately?
-       </p>
-       <h2>
-        Start with
-        <em>
-         Healing from Emotional Traumas
-        </em>
-        .
-       </h2>
-       <p>
-        You may not be ready to join a programme or talk about what you are carrying. The book gives you another place to begin — in your own time and in your own space.
-       </p>
-       <div class="btns">
-        <a class="btn btn-primary" href="books.html" style="background:#fff;color:#056367;border-color:#fff">
-         Buy the Book
-        </a>
-        <a class="btn btn-secondary" href="#options" style="background:transparent;color:#fff;border-color:#fff">
-         Explore Guided Support
-        </a>
-       </div>
-      </div>
-     </div>
-    </div>
-   </section>
-   <section class="section">
-    <div class="wrap">
-     <div class="capture">
-      <h2>
-       Not ready to join yet?
-      </h2>
-      <p>
-       Get programme updates, emotional-healing reflections, and notice of the next six-week cohort. No pressure — just a way to stay connected until you are ready.
-      </p>
-      <form action="https://formsubmit.co/ae3de5af71dcc6dde1b81cf12723e28e" class="capture-form" id="interestForm" method="POST">
-       <input name="_subject" type="hidden" value="The Great Reset - New Programme Lead"/>
-       <input name="_template" type="hidden" value="table"/>
-       <input name="_next" type="hidden" value="https://marshakerrtalley.com/thank-you.html"/>
-       <input name="_url" type="hidden" value="https://marshakerrtalley.com/six-week-emotional-healing-programme.html"/>
-       <input name="interest" type="hidden" value="The Great Reset - 6-Week Emotional Healing Programme"/>
-       <input name="_honey" style="display:none" type="text"/>
-       <input aria-label="First name" name="name" placeholder="First name" required="" type="text"/>
-       <input aria-label="Email address" name="email" placeholder="Email address" required="" type="email"/>
-       <button type="submit">
-        Send Me Programme Info
-       </button>
-      </form>
-      <p class="capture-note">
-       Your details will be sent directly to Marsha so you can receive programme information and updates. No HubSpot account is required.
-      </p>
-     </div>
-    </div>
-   </section>
-   <section class="section" id="faq">
-    <div class="wrap">
-     <p class="eyebrow" style="text-align:center">
-      Questions people often ask
-     </p>
-     <h2 class="section-title" style="text-align:center">
-      FAQ
-     </h2>
-     <div class="faq-list">
-      <details>
-       <summary>
-        Is this therapy?
-       </summary>
-       <p>
-        No. This is an educational personal-development and preventive wellbeing programme. It includes guided reflection and practical learning but does not diagnose or treat mental-health conditions.
-       </p>
-      </details>
-      <details>
-       <summary>
-        Is the programme only for men?
-       </summary>
-       <p>
-        No. The programme is for adults. The page speaks directly to men because men's emotional pain is often overlooked and some people may recognise themselves in the patterns described here.
-       </p>
-      </details>
-      <details>
-       <summary>
-        What if I am not comfortable talking in a group?
-       </summary>
-       <p>
-        You can ask about independent programme access or the option that includes 1:1 guided support. You can also begin privately with the book.
-       </p>
-      </details>
-      <details>
-       <summary>
-        Do I have to share personal details?
-       </summary>
-       <p>
-        No. You decide what you disclose. The programme is structured around learning, reflection, practical tools, and your own application.
-       </p>
-      </details>
-      <details>
-       <summary>
-        Why might chaos feel more familiar than a healthy relationship?
-       </summary>
-       <p>
-        Early environments can shape expectations about conflict, closeness, safety, and love. Familiarity does not mean a person consciously wants harmful relationships, and it does not determine their future. Awareness can help people notice patterns and make more intentional choices.
-       </p>
-      </details>
-      <details>
-       <summary>
-        How do I know which option is right for me?
-       </summary>
-       <p>
-        Email Marsha with a brief note about what you are looking for. You can discuss the available programme pathway without committing on the spot.
-       </p>
-      </details>
-      <details>
-       <summary>
-        How much does it cost?
-       </summary>
-       <p>
-        Current programme pricing and payment options are provided when you enquire, so you can see which level of support fits your needs.
-       </p>
-      </details>
-     </div>
-     <div class="btns" style="justify-content:center">
-      <a class="btn btn-primary" href="mailto:info@marshakerrtalley.com?subject=Question%20about%20the%206-week%20programme">
-       Email Marsha
-      </a>
-      <a class="btn btn-secondary" href="books.html">
-       Start with the Book
-      </a>
-     </div>
-    </div>
-   </section>
-  </main>
-  <button aria-controls="faqPanel" aria-expanded="false" class="faq-float" id="faqButton">
-   Questions? FAQ
-  </button>
-  <aside aria-hidden="true" class="faq-panel" id="faqPanel">
-   <button aria-label="Close FAQ" class="faq-close" id="faqClose">
-    ×
-   </button>
-   <h3>
-    Need a quick answer?
-   </h3>
-   <p>
-    <strong>
-     Is this therapy?
-    </strong>
-    <br/>
-    No. It is educational guided support.
-   </p>
-   <p>
-    <strong>
-     Only for men?
-    </strong>
-    <br/>
-    No. The programme is open to adults.
-   </p>
-   <p>
-    <strong>
-     Not ready to talk?
-    </strong>
-    <br/>
-    You can begin with the book or ask about independent access.
-   </p>
-   <p>
-    <a href="#faq">
-     Read all FAQs
-    </a>
-   </p>
-   <p>
-    <a href="mailto:info@marshakerrtalley.com?subject=Question%20about%20the%206-week%20programme">
-     Email Marsha directly
-    </a>
-   </p>
-  </aside>
-  <footer class="site-footer">
-   <div class="social-links">
-    <a href="https://www.linkedin.com/in/marshakerrtalley" rel="noopener" target="_blank">
-     LinkedIn
-    </a>
-    <span>
-     |
-    </span>
-    <a href="https://www.youtube.com/c/marshakerrtalley" rel="noopener" target="_blank">
-     YouTube
-    </a>
-    <span>
-     |
-    </span>
-    <a href="https://www.pinterest.com/marshakerrtalley" rel="noopener" target="_blank">
-     Pinterest
-    </a>
-   </div>
-   <p class="copyright">
-    Copyright ©
-    <span id="currentYear">
-    </span>
-    Marsha Kerr Talley — All Rights Reserved.
-   </p>
-   <nav class="footer-links">
-    <a href="/privacy-policy">
-     Privacy Policy
-    </a>
-    <a href="/shipping-return-policy">
-     Shipping &amp; Return Policy
-    </a>
-    <a href="/terms-and-conditions">
-     Terms and Conditions
-    </a>
-   </nav>
-  </footer>
-  <script>
-   document.getElementById('currentYear').textContent=new Date().getFullYear();const b=document.getElementById('faqButton'),p=document.getElementById('faqPanel'),c=document.getElementById('faqClose');function toggleFAQ(open){p.classList.toggle('open',open);p.setAttribute('aria-hidden',String(!open));b.setAttribute('aria-expanded',String(open));}b.addEventListener('click',()=>toggleFAQ(!p.classList.contains('open')));c.addEventListener('click',()=>toggleFAQ(false));
-  </script>
- </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Great Reset | Six-Week Emotional Wellness Programme | Marsha Kerr Talley</title>
+<meta name="description" content="The Great Reset is a six-week emotional wellness and preventive wellbeing programme for adults, professionals and leaders. Develop practical strategies for emotional awareness, sustainable performance, boundaries and intentional living with Marsha Kerr Talley.">
+<meta name="author" content="Marsha Kerr Talley">
+<meta name="copyright" content="Copyright © 2026 Marsha Kerr Talley. All rights reserved.">
+<meta name="rights-holder" content="Marsha Kerr Talley">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://marshakerrtalley.com/six-week-emotional-healing-programme.html">
+<meta property="og:title" content="The Great Reset | Marsha Kerr Talley">
+<meta property="og:description" content="Six weeks of structured emotional wellness education, practical strategies and intentional personal development.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://marshakerrtalley.com/marsha-strike-a-pose.jpg">
+<meta property="og:url" content="https://marshakerrtalley.com/six-week-emotional-healing-programme.html">
+<meta name="theme-color" content="#123d3d">
+<style>
+:root{--ink:#1c302f;--deep:#123d3d;--deeper:#0d2d2d;--teal:#237f7d;--aqua:#a2d4ce;--muted:#526461;--paper:#f7f5ef;--cream:#efede6;--white:#fff;--line:#d6dbd4;--warm:#bc9a60;--measure:1160px;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth;scroll-padding-top:94px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7}a{color:inherit;text-underline-offset:4px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #bd8b40;outline-offset:4px}img{display:block;max-width:100%;height:auto}button,input,select{font:inherit}button{cursor:pointer}h1,h2,h3,p{margin-top:0}h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.035em;line-height:1.09}h1{font-size:clamp(58px,7.5vw,104px);margin-bottom:18px}h2{font-size:clamp(35px,4.6vw,57px);margin-bottom:20px}h3{font-size:21px;line-height:1.3;letter-spacing:-.015em;margin-bottom:10px;font-weight:660}p{margin-bottom:15px}ul{padding-left:20px;margin:0 0 18px}li+li{margin-top:7px}blockquote{margin:0}.wrap{width:min(var(--measure),calc(100% - 76px));margin-inline:auto}.section{padding:88px 0}.section.light{background:var(--white)}.section.tint{background:var(--cream)}.section-dark{background:var(--deep);color:var(--white)}.section-dark h2,.section-dark h3{color:var(--white)}.section-dark p{color:#e2ede8}.kicker{font-weight:720;letter-spacing:.14em;text-transform:uppercase;font-size:12px;color:var(--teal);margin-bottom:13px;line-height:1.5}.section-dark .kicker,.hero .kicker{color:var(--aqua)}.lead{font-size:clamp(18px,2vw,21px);line-height:1.65;color:var(--muted);max-width:750px}.muted{color:var(--muted)}.fine{font-size:13px;line-height:1.65;color:var(--muted)}.rule{border:0;border-top:1px solid var(--line);margin:0}.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}.section-head{max-width:810px;margin-bottom:36px}.actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:24px}.button{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:13px 23px;border:1px solid var(--deep);border-radius:3px;background:var(--deep);color:#fff;text-decoration:none;font-size:14px;font-weight:680;line-height:1.35;transition:background .15s,color .15s;max-width:100%;text-align:center}.button:hover{background:var(--teal);border-color:var(--teal)}.button.outline{background:transparent;color:var(--deep)}.button.outline:hover{background:var(--deep);color:white}.section-dark .button,.hero .button{background:#f6f2e9;color:var(--deep);border-color:#f6f2e9}.section-dark .button:hover,.hero .button:hover{background:var(--aqua);border-color:var(--aqua)}.hero .button.outline,.section-dark .button.outline{color:white;background:transparent;border-color:#9dc8c1}.hero .button.outline:hover,.section-dark .button.outline:hover{background:white;color:var(--deep)}.text-link{font-weight:700;color:var(--teal);text-decoration:underline;text-underline-offset:5px}.section-dark .text-link{color:#c2e9e1}.skip{position:absolute;left:12px;top:-80px;background:white;color:var(--deep);padding:12px;z-index:99}.skip:focus{top:12px}
+.site-header{background:#fff;border-bottom:1px solid var(--line)}.header-inner{min-height:92px;display:flex;gap:35px;align-items:center;justify-content:space-between}.brand{display:flex;flex-shrink:0;align-items:center;text-decoration:none}.logo{width:184px;max-height:76px;object-fit:contain}.brand-fallback{font-family:var(--serif);font-size:23px;line-height:1.15;color:var(--deep)}.brand-fallback small{font:10px var(--sans);text-transform:uppercase;letter-spacing:.18em;display:block;margin-top:7px}.main-nav ul{display:flex;gap:24px;flex-wrap:wrap;list-style:none;margin:0;padding:0;justify-content:flex-end;align-items:center}.main-nav li+li{margin:0}.main-nav a{text-decoration:none;font-size:13px;white-space:nowrap}.main-nav a:hover{color:var(--teal);text-decoration:underline}.main-nav .active{font-weight:700;color:var(--teal)}
+.jumpbar{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}.jumpbar-inner{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:59px;overflow-x:auto;scrollbar-width:thin}.jumpbar a{font-size:13px;text-decoration:none;white-space:nowrap;font-weight:620;padding:14px 0}.jumpbar a:hover{text-decoration:underline;color:var(--teal)}.jumpbar .jump-enquire{color:var(--teal);font-weight:800}
+.hero{background:var(--deep);color:#fff;padding:70px 0 60px}.hero-layout{display:grid;grid-template-columns:1.26fr .74fr;gap:68px;align-items:center}.hero .subtitle{font-family:var(--serif);font-size:clamp(25px,3vw,38px);line-height:1.24;color:#e5e3d8;max-width:630px;margin-bottom:22px;letter-spacing:-.018em}.hero .hero-lead{font-size:18px;line-height:1.75;color:#dfece7;max-width:610px}.hero .fine{color:#c4d9d4;max-width:550px;margin-top:19px;margin-bottom:0}.hero-media{border-top:1px solid #6e9791;border-bottom:1px solid #6e9791;padding:14px 0}.hero-image{width:100%;height:clamp(260px,32vw,420px);object-fit:cover;object-position:center 34%;background:#285251}.hero-media figcaption{display:flex;align-items:start;gap:18px;justify-content:space-between;padding-top:14px;font-size:13px;color:#d8e9e3;line-height:1.5}.hero-media figcaption strong{display:block;color:white;font-size:16px}.hero-media .small-brand{text-align:right;color:var(--aqua);font-size:12px;line-height:1.5}.photo-fallback{min-height:280px;display:flex;align-items:center;padding:28px;background:var(--deeper);font-family:var(--serif);font-size:clamp(28px,3.4vw,42px);color:#f0eee3;line-height:1.2}.photo-fallback[hidden]{display:none}.hero-media{margin:0}.trustbar{background:#fff;border-bottom:1px solid var(--line)}.trustbar .wrap{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0}.trustitem{padding:22px 24px;line-height:1.45;border-right:1px solid var(--line)}.trustitem:first-child{padding-left:0}.trustitem:last-child{border-right:0}.trustitem strong{display:block;font-size:15px;letter-spacing:-.01em;color:var(--deep);margin-bottom:4px}.trustitem span{font-size:13px;color:var(--muted)}
+.intro-grid{display:grid;grid-template-columns:.88fr 1.12fr;gap:74px;align-items:start}.intro-copy{max-width:560px}.outcome-list{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}.outcome-list li{display:grid;grid-template-columns:38px 1fr;gap:14px;padding:18px 0;border-bottom:1px solid var(--line);margin:0}.outcome-list .mark{display:flex;align-items:center;justify-content:center;border:1px solid #a7bcb5;width:30px;height:30px;color:var(--teal);font-weight:700;font-size:16px;line-height:1}.outcome-list h3{font-size:19px;margin:0 0 4px}.outcome-list p{margin:0;color:var(--muted);font-size:15px}.editorial-note{border-left:3px solid var(--warm);padding:2px 0 2px 22px;margin-top:28px}.editorial-note p{margin:0}.editorial-note .quote{font-family:var(--serif);font-size:25px;line-height:1.42;color:var(--deep)}.editorial-note cite{font-style:normal;font-size:13px;color:var(--muted);display:block;margin-top:8px}
+.testimonial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;align-items:start}.testimonial{padding:28px 25px 24px;border-top:2px solid var(--teal);background:#fff;min-width:0;box-shadow:0 8px 24px #163b3410}.testimonial .relationship{font-size:11px;font-weight:720;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}.testimonial .excerpt{font-family:var(--serif);font-size:clamp(21px,2vw,26px);line-height:1.4;letter-spacing:-.02em;color:var(--deep);margin-bottom:21px}.testimonial .byline{padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);line-height:1.5}.testimonial .byline strong{display:block;font-size:16px;color:var(--deep);margin-bottom:4px}.testimonial details{margin-top:17px}.testimonial summary{font-size:13px;color:var(--teal);font-weight:700;cursor:pointer}.testimonial details blockquote{margin-top:14px;font-size:14px;line-height:1.7}.testimonial details p:last-child{margin-bottom:0}.source-note{margin:20px 0 0;font-size:13px;color:var(--muted)}
+.journey{border-top:1px solid var(--line)}.week{display:grid;grid-template-columns:96px minmax(0,.92fr) minmax(0,1.08fr);gap:24px;padding:24px 0;border-bottom:1px solid var(--line);align-items:start}.week .week-num{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);font-weight:750;padding-top:4px}.week h3{font-size:21px;margin:0}.week p{margin:0;color:var(--muted);font-size:16px}.included{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;background:var(--cream);padding:30px 34px;margin-top:34px}.included h3{font-family:var(--serif);font-size:30px;line-height:1.15;letter-spacing:-.022em;font-weight:400;margin-bottom:8px;color:var(--deep)}.included p{margin-bottom:0;color:var(--muted);font-size:15px}.included ul{margin:0;columns:2;column-gap:36px;font-size:14px;line-height:1.5;list-style:disc}.included li{break-inside:avoid;margin:0 0 10px}
+.option-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.option{border:1px solid var(--line);padding:30px 25px;background:#fff;display:flex;flex-direction:column;min-width:0}.option.featured{background:var(--deep);color:white;border-color:var(--deep)}.option h3{font-family:var(--serif);font-size:31px;letter-spacing:-.035em;font-weight:400;line-height:1.13;margin-bottom:12px;color:var(--deep)}.option.featured h3{color:white}.option .intro{font-size:15px;line-height:1.65;color:var(--muted);margin:0 0 20px}.option.featured .intro,.option.featured .fine{color:#d6e5df}.option ul{font-size:14px;margin-bottom:24px}.option .button{align-self:flex-start;margin-top:auto;text-align:left}.option .fine{margin:14px 0 0}.option.featured .button{background:var(--paper);color:var(--deep);border-color:var(--paper)}.option.featured .button:hover{background:var(--aqua);border-color:var(--aqua)}.investment-note{border-top:1px solid var(--line);padding-top:22px;margin-top:32px;display:grid;grid-template-columns:1fr 2fr;gap:28px}.investment-note h3{font-size:18px;color:var(--deep);margin:0}.investment-note p{color:var(--muted);font-size:15px;margin:0}
+.about-grid{display:grid;grid-template-columns:1fr .94fr;gap:66px;align-items:center}.about-grid .lead{color:#d8e8e3}.about-grid .credentials{padding:20px 0 0;margin-top:22px;border-top:1px solid #71958d;display:grid;gap:10px}.credentials span{display:block;line-height:1.45;font-size:14px;color:#dcf0e9}.credentials strong{color:white;display:block;font-size:17px;font-weight:680}.video-shell{background:#071c1c;aspect-ratio:16/9;width:100%}.video-shell iframe{width:100%;height:100%;border:0;display:block}.video-caption{font-size:13px;margin:12px 0 0!important;color:#d6e5df!important}.men-note{display:grid;grid-template-columns:.75fr 1.25fr;gap:48px;align-items:start;border-top:1px solid var(--line);padding-top:34px;margin-top:44px}.men-note h3{font-family:var(--serif);font-size:30px;color:var(--deep);font-weight:400;line-height:1.18}.men-note p{color:var(--muted);margin-bottom:0}
+.book-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:58px;align-items:center;max-width:900px;margin:auto}.book-visual{display:flex;justify-content:center;align-items:center;background:#e5e4d9;padding:32px;min-width:0}.book-visual img{max-height:290px;max-width:100%;width:auto;box-shadow:12px 14px 20px #1c302f30}.book-visual .book-fallback{border:1px solid var(--line);background:var(--deep);color:white;padding:30px 23px;min-height:224px;max-width:190px;text-align:center;font-family:var(--serif);font-size:24px;line-height:1.25}.book-fallback span{font:11px var(--sans);display:block;margin-top:26px;color:#c7e4db}.book-fallback[hidden]{display:none}
+.faq-grid{display:grid;grid-template-columns:.8fr 1.4fr;gap:65px;align-items:start}.faq-list{border-top:1px solid var(--line)}.faq-list details{border-bottom:1px solid var(--line);padding:15px 0}.faq-list summary{list-style:none;cursor:pointer;font-weight:650;color:var(--deep);font-size:17px;display:flex;align-items:flex-start;justify-content:space-between;gap:20px;line-height:1.45}.faq-list summary::-webkit-details-marker{display:none}.faq-list summary::after{content:'+';font-size:23px;line-height:1;color:var(--teal);flex:none;font-weight:400}.faq-list details[open] summary::after{content:'−'}.faq-list details p{font-size:15px;color:var(--muted);margin:10px 26px 0 0}
+.enquiry{background:var(--deep);color:white}.enquiry-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:75px;align-items:center}.enquiry .lead{color:#d7e8e1}.enquiry-form{background:var(--paper);color:var(--ink);padding:32px;display:grid;gap:16px}.enquiry-form h3{font-family:var(--serif);font-weight:400;font-size:29px;margin:0;color:var(--deep);line-height:1.1}.enquiry-form label{font-size:13px;font-weight:650;display:block;margin-bottom:6px}.enquiry-form input:not([type=hidden]),.enquiry-form select{display:block;width:100%;height:48px;border:1px solid #b9c5bc;background:white;border-radius:2px;color:var(--ink);padding:9px 12px;min-width:0}.enquiry-form .two-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}.enquiry-form .button{justify-self:start;background:var(--deep);color:white;border-color:var(--deep)}.enquiry-form .button:hover{background:var(--teal);border-color:var(--teal)}.enquiry-form .fine{margin:0;color:var(--muted)}.scope{padding-top:24px;border-top:1px solid #779d93;margin-top:30px;font-size:14px;color:#deeee7}.scope strong{color:white}.scope p:last-child{margin-bottom:0}
+.site-footer{padding:36px 0;background:#fff}.footer-top{display:flex;justify-content:space-between;gap:36px;align-items:start;margin-bottom:26px}.footer-brand{font-family:var(--serif);font-size:25px;color:var(--deep);margin:0;line-height:1.2}.footer-brand span{font:12px var(--sans);display:block;color:var(--muted);margin-top:8px}.footer-nav{display:flex;flex-wrap:wrap;gap:14px 20px;justify-content:flex-end;font-size:13px}.footer-nav a{color:var(--muted);text-decoration:none}.footer-nav a:hover{text-decoration:underline;color:var(--teal)}.site-footer .copyright{font-size:13px;color:var(--muted);margin:20px 0 8px}.ip-notice{border-top:1px solid var(--line);padding-top:18px}.ip-notice summary{font-size:13px;color:var(--deep);font-weight:700;cursor:pointer}.ip-body{max-width:850px;font-size:12px;line-height:1.65;color:var(--muted);margin-top:16px}.ip-body p,.ip-body ul{margin-bottom:10px}
+@media(max-width:1000px){.wrap{width:calc(100% - 56px)}.header-inner{gap:20px}.main-nav ul{gap:14px}.hero-layout{gap:40px}.intro-grid,.about-grid,.faq-grid,.enquiry-grid,.split{gap:40px}.week{grid-template-columns:76px minmax(0,.95fr) minmax(0,1.05fr);gap:18px}.testimonial-grid{gap:14px}.testimonial{padding:20px 18px}.option-grid{gap:12px}.option{padding:25px 19px}.section{padding:70px 0}}
+@media(max-width:760px){html{scroll-padding-top:70px}.wrap{width:calc(100% - 40px)}.header-inner{display:block;padding:15px 0 13px;text-align:center}.brand{justify-content:center;margin-bottom:12px}.logo{width:155px}.main-nav ul{justify-content:center;gap:10px 20px}.main-nav a{font-size:12px}.jumpbar-inner{min-height:50px;gap:22px;justify-content:flex-start}.jumpbar a{font-size:12px;padding:11px 0}.hero{padding:48px 0 35px}.hero-layout,.intro-grid,.about-grid,.faq-grid,.enquiry-grid,.split{grid-template-columns:1fr;gap:30px}.hero h1{font-size:clamp(51px,12vw,78px)}.hero .subtitle{font-size:29px}.hero-image{height:360px;object-position:center 33%}.hero-media{max-width:520px}.hero .hero-lead{font-size:17px}.hero .actions{gap:12px}.trustbar .wrap{grid-template-columns:1fr}.trustitem,.trustitem:first-child,.trustitem:last-child{border-right:0;border-bottom:1px solid var(--line);padding:13px 0}.trustitem:last-child{border-bottom:0}.section{padding:55px 0}.section-head{margin-bottom:27px}h2{font-size:39px}.testimonial-grid,.option-grid{grid-template-columns:1fr;gap:17px}.testimonial{padding:23px}.testimonial .excerpt{font-size:25px}.option{padding:26px}.week{grid-template-columns:74px 1fr;gap:7px 13px;padding:20px 0}.week p{grid-column:2;font-size:15px}.week h3{font-size:19px}.included,.investment-note,.men-note,.book-grid{grid-template-columns:1fr;gap:19px}.included{padding:25px}.included ul{columns:1}.men-note{margin-top:25px}.book-visual{padding:25px}.book-visual img{max-height:245px}.enquiry-form{padding:23px}.enquiry-form .two-fields{grid-template-columns:1fr}.footer-top{display:block}.footer-nav{justify-content:flex-start;margin-top:18px}.footer-brand{font-size:23px}}
+@media(max-width:380px){.wrap{width:calc(100% - 32px)}.hero h1{font-size:50px}.actions{align-items:stretch;flex-direction:column}.actions .button{width:100%}.hero-image{height:275px}.week{grid-template-columns:61px 1fr;gap:7px 10px}.option{padding:23px}.enquiry-form{padding:19px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="brand" href="https://marshakerrtalley.com/index.html" aria-label="Marsha Kerr Talley home">
+<img class="logo" src="https://marshakerrtalley.com/MKT-logo-3.png" alt="Marsha Kerr Talley – Live Inspired" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+<span class="brand-fallback" hidden>Marsha Kerr Talley<small>Live Inspired</small></span></a>
+<nav class="main-nav" aria-label="Main navigation"><ul>
+<li><a href="https://marshakerrtalley.com/index.html">Home</a></li>
+<li><a class="active" href="https://marshakerrtalley.com/work-with-me.html">Work With Me</a></li>
+<li><a href="https://marshakerrtalley.com/books.html">Books</a></li>
+<li><a href="https://marshakerrtalley.com/podcast.html">Podcast</a></li>
+<li><a href="https://marshakerrtalley.com/reflections.html">Reflections</a></li>
+</ul></nav>
+</div>
+</header>
+<nav class="jumpbar" aria-label="Programme navigation"><div class="wrap jumpbar-inner">
+<a href="#start">Overview</a><a href="#testimonials">Recommendations</a><a href="#programme">The Six Weeks</a><a href="#options">Ways to Join</a><a href="#about">Meet Marsha</a><a href="#faq">FAQ</a><a class="jump-enquire" href="#enquire">Enquire</a>
+</div></nav>
+<main id="main">
+<section class="hero" id="start">
+<div class="wrap hero-layout">
+<div>
+<p class="kicker">A six-week emotional wellness programme</p>
+<h1>The Great Reset</h1>
+<p class="subtitle">Unlearn the chaos.<br>Break the patterns. Choose differently.</p>
+<p class="hero-lead">You can be capable, accomplished and outwardly strong while carrying a great deal internally. The Great Reset offers a structured space to understand your patterns, develop practical wellbeing strategies and make more intentional choices about how you live, work and relate to others.</p>
+<div class="actions"><a class="button" href="#enquire">Enquire about working together</a><a class="button outline" href="#programme">Explore the six weeks</a></div>
+<p class="fine">For adults, professionals and leaders. Educational personal development and preventive wellbeing, not clinical therapy.</p>
+</div>
+<figure class="hero-media">
+<img class="hero-image" src="https://marshakerrtalley.com/marsha-strike-a-pose.jpg" alt="Marsha Kerr Talley" fetchpriority="high" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+<div class="photo-fallback" hidden>You do not have to wait until everything falls apart to do something different.</div>
+<figcaption><span><strong>Marsha Kerr Talley</strong>Educator, author &amp; preventive wellbeing consultant</span><span class="small-brand">Turning Pain Into<br>Possibility™</span></figcaption>
+</figure>
+</div>
+</section>
+<div class="trustbar"><div class="wrap">
+<div class="trustitem"><strong>20+ years of education experience</strong><span>Across the UK, USA and Jamaica</span></div>
+<div class="trustitem"><strong>Structured, practical learning</strong><span>Six weeks of guided personal development</span></div>
+<div class="trustitem"><strong>Individual and group pathways</strong><span>Support that respects your capacity and privacy</span></div>
+</div></div>
+
+<section class="section light" id="approach"><div class="wrap intro-grid">
+<div class="intro-copy">
+<p class="kicker">The purpose</p><h2>Success does not mean you have to carry everything.</h2>
+<p class="lead">The patterns that helped you survive difficult circumstances may not be the ones that help you live well today.</p>
+<p>You may find yourself overthinking, striving for perfection, taking on too much, struggling to communicate your needs or feeling depleted by relationships and responsibilities. You may be navigating a significant life transition or simply recognise that the way you have been functioning is no longer sustainable.</p>
+<p>The programme is designed to help you develop self-awareness and apply practical strategies in the circumstances that matter to you.</p>
+<div class="editorial-note"><p class="quote">“You can survive a difficult environment and still behave like you are in that same place everywhere you go.”</p><cite>Marsha Kerr Talley</cite></div>
+</div>
+<div>
+<h3>What we work towards</h3>
+<ul class="outcome-list">
+<li><span class="mark" aria-hidden="true">✓</span><div><h3>Understand your patterns</h3><p>Notice how experiences, beliefs and expectations may influence your choices, responses and relationships.</p></div></li>
+<li><span class="mark" aria-hidden="true">✓</span><div><h3>Recognise stress and limits earlier</h3><p>Develop greater awareness of your capacity, familiar stress signals and everyday habits that deplete you.</p></div></li>
+<li><span class="mark" aria-hidden="true">✓</span><div><h3>Respond with greater intention</h3><p>Practise ways to pause, reflect and make choices that align with your needs and values.</p></div></li>
+<li><span class="mark" aria-hidden="true">✓</span><div><h3>Communicate boundaries with confidence</h3><p>Explore realistic expectations, communication and healthier ways of relating to others.</p></div></li>
+<li><span class="mark" aria-hidden="true">✓</span><div><h3>Build a sustainable way forward</h3><p>Develop a practical continuation plan for the life you want to create, beyond the six weeks.</p></div></li>
+</ul>
+</div>
+</div></section>
+
+<section class="section tint" id="testimonials"><div class="wrap">
+<div class="section-head"><p class="kicker">Client and professional recommendations</p><h2>In their own words.</h2><p class="lead">Perspectives from people who have experienced my work.</p></div>
+<div class="testimonial-grid">
+<article class="testimonial">
+<p class="relationship">Client recommendation</p>
+<blockquote class="excerpt">“Through our sessions, I gained deeper self-awareness, practical strategies and a sense of control over my responses.”</blockquote>
+<div class="byline"><strong>Doris Walsh</strong>Energy Leadership &amp; support for high-achieving parents<br>2 April 2025</div>
+<details><summary>Read full recommendation</summary><blockquote><p>Working with Marsha was truly empowering and fun. I came to her feeling unsure and frustrated with my emotions in certain situations and relationships, unsure of how to handle them effectively. Through our sessions, I gained deeper self-awareness, practical strategies and a sense of control over my responses. Marsha provided a safe, judgement-free space that allowed me to explore my emotions, challenge my beliefs and build resilience. I now approach these challenges with greater confidence and I feel more at ease in my interactions. If you're looking for a coach who combines deep insight with actionable guidance, I recommend you book in a call with Marsha.</p></blockquote></details>
+</article>
+<article class="testimonial">
+<p class="relationship">Six-week programme participant</p>
+<blockquote class="excerpt">“The activities helped me understand past events, bringing clarity and ultimately boosting my confidence.”</blockquote>
+<div class="byline"><strong>Andrew J. Langley</strong>Civic &amp; Spatial Design Researcher<br>3 September 2024</div>
+<details><summary>Read full recommendation</summary><blockquote><p>Overthinking and striving for perfection often kept me from reaching my goals, despite my strong work ethic. I thought overthinking and striving for perfection was just part of who I was. But in truth, these were signs of my need for approval from others and feeling like I wasn't enough.</p><p>This six-week emotional wellness course was transformative. With the support of the coach, Marsha Kerr Talley, and her course content, I was able to identify and remove the barriers that were holding me back. The activities helped me understand past events, bringing clarity and ultimately boosting my confidence. The course offers a framework to explore the optimal tools for development. If you engage fully, it's challenging, but absolutely worth it!</p></blockquote></details>
+</article>
+<article class="testimonial">
+<p class="relationship">Professional endorsement</p>
+<blockquote class="excerpt">“She challenges you with love, listens with presence, and holds you accountable with grace.”</blockquote>
+<div class="byline"><strong>Deirdre LaBassiere</strong>LL.B(Hons), PG.Dip.Camb., FTLS<br>Governance &amp; Leadership Strategist<br>13 July 2025</div>
+<details><summary>Read full recommendation</summary><blockquote><p>A more empathic, encouraging, and empowering woman I have never met.</p><p>Marsha doesn’t just talk about emotional wellness, she embodies it. She challenges you with love, listens with presence, and holds you accountable with grace. And yes, she’ll tell you the truth you’ve been avoiding, but she’ll do it in a way that honours your humanity and nudges you into your healing.</p><p>If you’re tired of sugarcoated silence and ready for transformative growth, this is the woman to coach you.</p><p>I have had this woman see me. She genuinely hears the things you’re not saying. And she holds space for the version of you that you haven’t yet dared to become.</p><p>Thank you, Marsha, for creating an emotional wellness programme will not only shift mindsets but reintroduce people to the whole, worthy, wise self that’s been waiting within.</p></blockquote></details>
+</article>
+</div>
+<p class="source-note">Recommendations originally shared on <a href="https://www.linkedin.com/in/marshakerrtalley" target="_blank" rel="noopener noreferrer">LinkedIn</a>. They reflect individual experiences and professional perspectives; outcomes vary.</p>
+</div></section>
+
+<section class="section light" id="programme"><div class="wrap">
+<div class="section-head"><p class="kicker">The Great Reset curriculum</p><h2>Six weeks. A clear framework for change.</h2><p class="lead">Each week builds on the previous one through guided learning, reflection and practical application. You decide what you share, and the pace of guided support respects your circumstances.</p></div>
+<div class="journey">
+<article class="week"><span class="week-num">Week 1</span><h3>Understanding Stress, Pain &amp; the Body</h3><p>Explore how sustained stress and difficult experiences may affect energy, reactions and decision-making. Learn to notice your own responses and everyday capacity.</p></article>
+<article class="week"><span class="week-num">Week 2</span><h3>Triggers, Familiarity &amp; Early Warning Signs</h3><p>Recognise familiar patterns, beliefs and early stress signals. Explore what helps you identify pressure before it becomes overwhelming.</p></article>
+<article class="week"><span class="week-num">Week 3</span><h3>Regulation, Recovery &amp; Emotional Awareness</h3><p>Build a practical toolkit to pause, name what you are experiencing and support yourself through everyday demands.</p></article>
+<article class="week"><span class="week-num">Week 4</span><h3>Boundaries, Relationships &amp; Self-Leadership</h3><p>Reflect on what you tolerate and how you communicate. Practise boundaries and choices that respect your needs and relationships.</p></article>
+<article class="week"><span class="week-num">Week 5</span><h3>Identity, Values &amp; Healthier Choices</h3><p>Reconnect with what matters to you, your self-respect and your sense of purpose. Consider the life and relationships you want to create.</p></article>
+<article class="week"><span class="week-num">Week 6</span><h3>Integration: Turning Pain Into Possibility™</h3><p>Bring the learning together in a personal continuation plan. Identify the strategies, routines and choices you want to carry forward.</p></article>
+</div>
+<div class="included">
+<div><h3>More than a conversation.</h3><p>A structured learning experience with tools you can return to after the programme ends.</p></div>
+<ul><li>Six-week learning framework</li><li>Practical exercises and reflection prompts</li><li>Stress-awareness and regulation tools</li><li>Boundary and communication practice</li><li>Continuation resources</li><li>Certificate of Completion</li></ul>
+</div>
+</div></section>
+
+<section class="section" id="options"><div class="wrap">
+<div class="section-head"><p class="kicker">Ways to participate</p><h2>Choose the support that fits your life.</h2><p class="lead">The same core framework, with different levels of guidance. Enquire to discuss your needs, availability and preferred format.</p></div>
+<div class="option-grid">
+<article class="option"><h3>Independent<br>programme access</h3><p class="intro">For adults who prefer to work through the material privately, with a clear structure.</p><ul><li>Six-week guided learning structure</li><li>Weekly activities and reflection prompts</li><li>Practical tools and resources</li><li>Certificate of Completion</li></ul><a class="button outline" href="mailto:info@marshakerrtalley.com?subject=The%20Great%20Reset%20-%20Independent%20Programme%20Access">Enquire about access</a></article>
+<article class="option"><h3>Small-group<br>cohort</h3><p class="intro">For adults who value live guidance, shared learning and accountability in a small group.</p><ul><li>Six-week cohort experience</li><li>Weekly live remote sessions</li><li>Guided reflection toolkit</li><li>Practical regulation and pattern-awareness tools</li><li>Certificate of Completion</li></ul><a class="button outline" href="mailto:info@marshakerrtalley.com?subject=The%20Great%20Reset%20-%20Small%20Group%20Cohort">Enquire about a cohort</a></article>
+<article class="option featured"><h3>Private<br>guided support</h3><p class="intro">For those who want a more tailored experience and individual guidance alongside the structured programme.</p><ul><li>Six-week programme access</li><li>Two 1:1 guided support sessions</li><li>Additional reflective resources where appropriate</li><li>Personalised continuation plan</li><li>Certificate of Completion</li></ul><p class="fine">A fully private six-week format may be arranged following an initial conversation.</p><a class="button" href="mailto:info@marshakerrtalley.com?subject=The%20Great%20Reset%20-%20Private%20Guided%20Support">Discuss private support</a></article>
+</div>
+<div class="investment-note"><h3>Programme fees</h3><p>Fees and payment arrangements are provided upon enquiry, based on the chosen pathway and level of individual guidance. You will receive the agreed scope and fee before committing.</p></div>
+</div></section>
+
+<section class="section section-dark" id="about"><div class="wrap about-grid">
+<div>
+<p class="kicker">Meet your programme facilitator</p><h2>Marsha Kerr Talley</h2>
+<p class="lead">Educator. Author. Preventive wellbeing and leadership consultant.</p>
+<p>My work draws on more than two decades in education, special education, behaviour support and leadership across the United Kingdom, United States and Jamaica. I combine a grounded understanding of human behaviour with practical learning, reflection and accountability.</p>
+<p>I developed <strong>Turning Pain Into Possibility™</strong> to help people move from awareness towards intentional action. My approach is compassionate, honest and structured. I will respect your boundaries while encouraging you to consider the choices within your control.</p>
+<div class="credentials"><span><strong>MSc in Special Education</strong>Education, individualised support and learning</span><span><strong>Author of Healing from Emotional Traumas</strong>Creator of The Great Reset</span></div>
+<div class="actions"><a class="button" href="https://marshakerrtalley.com/work-with-me.html">Explore my professional work</a></div>
+</div>
+<div id="video"><div class="video-shell"><iframe title="Emotional healing with Marsha Kerr Talley" src="https://www.youtube.com/embed/0MHs2WVPYAg" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="video-caption">A conversation about emotional healing. <a class="text-link" href="https://www.youtube.com/watch?v=0MHs2WVPYAg" target="_blank" rel="noopener noreferrer">Watch on YouTube if the player is unavailable.</a></p></div>
+</div></section>
+
+<section class="section light" id="men"><div class="wrap"><div class="section-head"><p class="kicker">An inclusive programme</p><h2>Men deserve to be heard, too.</h2><p class="lead">Men are often expected to provide, perform, protect and keep moving. That does not remove the need to be understood, supported or given space to reflect.</p></div>
+<div class="men-note"><h3>When chaos feels familiar, peace can feel unfamiliar.</h3><p>Difficult early environments can influence what we tolerate, how we respond to conflict and what we expect of relationships. Familiarity is not destiny. The Great Reset invites adults of all genders to explore these patterns without judgement and consider different ways of relating to themselves and others. You decide what you disclose.</p></div>
+</div></section>
+
+<section class="section tint" id="book"><div class="wrap book-grid">
+<div class="book-visual"><img src="https://marshakerrtalley.com/healing-from-emotional-traumas.jpg" alt="Book cover: Healing from Emotional Traumas by Marsha Kerr Talley" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="book-fallback" hidden>Healing from Emotional Traumas<span>Marsha Kerr Talley</span></div></div>
+<div><p class="kicker">Begin at your own pace</p><h2>Healing from Emotional Traumas</h2><p class="lead">If you prefer to begin independently, my book offers a private space for reflection, in your own time and on your own terms.</p><div class="actions"><a class="button" href="https://marshakerrtalley.com/books.html">Explore the book</a><a class="text-link" href="#options">Explore guided support</a></div></div>
+</div></section>
+
+<section class="section light" id="faq"><div class="wrap faq-grid">
+<div><p class="kicker">Before you begin</p><h2>Your questions, answered.</h2><p class="lead">You are welcome to ask about the programme before making a decision.</p><a class="text-link" href="mailto:info@marshakerrtalley.com?subject=Question%20about%20The%20Great%20Reset">Ask Marsha a question</a></div>
+<div class="faq-list">
+<details><summary>Is this therapy?</summary><p>No. The Great Reset is an educational personal-development and preventive wellbeing programme. It does not diagnose or treat mental-health conditions and is not psychotherapy, counselling, medical treatment or crisis care.</p></details>
+<details><summary>Who is the programme for?</summary><p>Adults who want to develop emotional awareness, practical strategies, clearer boundaries and intentional choices. It is open to adults of all genders, including professionals and leaders.</p></details>
+<details><summary>Do I have to share personal details?</summary><p>No. You decide what you disclose. Guided reflection can focus on everyday experiences, practical learning and your own application. You may decline activities you do not feel comfortable undertaking.</p></details>
+<details><summary>What if I am not comfortable in a group?</summary><p>You can enquire about independent access, programme access with individual guidance or a fully private format arranged in advance.</p></details>
+<details><summary>Why might difficult patterns feel familiar?</summary><p>Early environments can influence expectations about conflict, closeness and safety. Familiarity does not mean that a person wants harmful relationships, and it does not determine their future.</p></details>
+<details><summary>Can I use this alongside professional care?</summary><p>Where appropriate, educational support can sit alongside care from a qualified healthcare or mental-health professional. If your needs fall outside the programme's scope, qualified clinical or emergency support should take priority.</p></details>
+<details><summary>How much does the programme cost?</summary><p>Current fees and payment arrangements are shared when you enquire. Your chosen pathway, scope and fee will be agreed before you enrol.</p></details>
+<details><summary>How do I get started?</summary><p>Send an enquiry indicating which format interests you. We can discuss your goals, the available pathway, suitability and practical arrangements before you commit. Please do not include sensitive medical information in the enquiry form.</p></details>
+</div>
+</div></section>
+
+<section class="section section-dark enquiry" id="enquire"><div class="wrap enquiry-grid">
+<div><p class="kicker">Work with Marsha</p><h2>Make room for the life you want to build.</h2><p class="lead">If you are ready to invest in your personal development, get in touch to discuss the right level of structured support for you.</p><div class="actions"><a class="button" href="mailto:info@marshakerrtalley.com?subject=The%20Great%20Reset%20-%20Programme%20Enquiry">Email Marsha directly</a></div>
+<div class="scope"><p><strong>Professional scope</strong></p><p>The Great Reset provides educational support, guided reflection and practical learning. It does not replace therapy, clinical care, medical advice or emergency support. Where individual needs exceed the scope of this work, referral to an appropriately qualified professional is encouraged.</p></div>
+</div>
+<form action="https://formsubmit.co/ae3de5af71dcc6dde1b81cf12723e28e" method="POST" id="interestForm" class="enquiry-form">
+<h3>Programme enquiry</h3>
+<input type="hidden" name="_subject" value="The Great Reset - New Programme Lead">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="https://marshakerrtalley.com/thank-you.html">
+<input type="hidden" name="_url" value="https://marshakerrtalley.com/six-week-emotional-healing-programme.html">
+<input type="hidden" name="interest" value="The Great Reset - 6-Week Emotional Healing Programme">
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+<div class="two-fields"><div><label for="first-name">First name</label><input id="first-name" name="name" autocomplete="given-name" required placeholder="Your first name"></div><div><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div></div>
+<div><label for="pathway">Preferred pathway</label><select id="pathway" name="pathway" required><option value="">Select a pathway</option><option>Independent programme access</option><option>Small-group cohort</option><option>Private guided support</option><option>Programme information only</option><option>Not sure yet</option></select></div>
+<p class="fine">Your contact details and selected pathway will be sent through FormSubmit to Marsha for programme information and follow-up. Please do not submit sensitive medical or personal information. <a href="https://marshakerrtalley.com/privacy-policy">Privacy policy</a>.</p>
+<button class="button" type="submit">Request programme information</button>
+</form>
+</div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="footer-top"><p class="footer-brand">Marsha Kerr Talley<span>Live Inspired | Turning Pain Into Possibility™</span></p>
+<nav class="footer-nav" aria-label="Footer navigation"><a href="https://www.linkedin.com/in/marshakerrtalley" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.youtube.com/c/marshakerrtalley" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.pinterest.com/marshakerrtalley" target="_blank" rel="noopener noreferrer">Pinterest</a><a href="https://marshakerrtalley.com/privacy-policy">Privacy Policy</a><a href="https://marshakerrtalley.com/shipping-return-policy">Shipping &amp; Return Policy</a><a href="https://marshakerrtalley.com/terms-and-conditions">Terms and Conditions</a></nav>
+</div>
+<details class="ip-notice" open><summary>Copyright &amp; Intellectual Property Notice</summary>
+<div class="ip-body">
+<p>© 2026 Marsha Kerr Talley. All rights reserved.</p>
+<p>This programme is an original educational resource conceived, designed and developed by Marsha Kerr Talley, drawing upon her professional expertise, educational philosophy, instructional practice and experience working with diverse learners.</p>
+<p>While digital development tools have been used to support its technical implementation, the programme's original human-authored content, instructional design, creative direction and educational architecture remain the intellectual property of Marsha Kerr Talley, to the extent protected by applicable law.</p>
+<p>Access to this programme does not constitute a transfer of ownership, intellectual property rights or permission to reproduce, adapt, redistribute or commercialise the programme.</p>
+<p>No individual, school, college, university, organisation or institution may, without prior written authorisation:</p>
+<ul><li>Copy, clone, reproduce or substantially replicate protected elements of the programme.</li><li>Use artificial intelligence to recreate, extract, adapt or duplicate its protected content or original design.</li><li>Remove, obscure or replace copyright notices, authorship attribution or branding.</li><li>Rebrand, distribute, resell or present the programme as their own work.</li><li>Incorporate protected programme content into another platform, product, training programme or institutional resource.</li><li>Use the programme's protected content or source code for AI training, model development or automated reproduction.</li></ul>
+<p>Permission to access or use this programme is limited, non-exclusive, non-transferable and subject to the conditions established by its creator.</p>
+<p>Sharing a link does not grant permission to reproduce, modify, distribute or commercially exploit the programme.</p>
+<p>All rights not expressly granted are reserved.</p>
+<p>For institutional licensing, authorised reproduction, professional collaboration or commercial use, please contact Marsha Kerr Talley through <a href="mailto:info@marshakerrtalley.com">info@marshakerrtalley.com</a>.</p>
+<p><strong>Permitted learning use and third-party rights</strong></p>
+<p>Participants may access the official programme and print or save personal learning records and resources expressly provided for printing, for their intended educational use. This does not grant permission to reproduce the platform or distribute its protected materials beyond that permission. Statutory exceptions remain unaffected.</p>
+<p>Third-party films, materials and recommendations remain subject to their respective owners' rights.</p>
+</div></details>
+<p class="copyright">Copyright © <span id="currentYear">2026</span> Marsha Kerr Talley — All Rights Reserved.</p>
+</div></footer>
+<script>
+document.getElementById('currentYear').textContent = new Date().getFullYear();
+</script>
+</body>
 </html>
